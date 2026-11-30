@@ -2,8 +2,8 @@
  "built_at": "2026-11-29T09:23:46+00:00",
  "score_kind": "weather_calendar_model",
  "score_note_ru": "Модель условий из погоды, праздников, цены нефти и курсов валют, а не измерение спроса",
- "stale": false,
- "updated_at": "2026-11-29T09:23:46+00:00",
+ "stale": true,
+ "updated_at": "2026-11-30T10:33:44+00:00",
  "regions": {
   "bangkok": [
    {
@@ -902,17 +902,17 @@
  },
  "fx": {
   "USD": 1,
-  "AUD": 1.502995,
-  "CNY": 6.674992,
-  "EUR": 0.913638,
-  "GBP": 0.76313,
-  "INR": 92.944558,
-  "KRW": 1335.523444,
-  "MYR": 4.120579,
-  "RUB": 82.142513,
-  "THB": 33.956269
+  "AUD": 1.504784,
+  "CNY": 6.663913,
+  "EUR": 0.914315,
+  "GBP": 0.763443,
+  "INR": 93.154575,
+  "KRW": 1334.281525,
+  "MYR": 4.122247,
+  "RUB": 82.184399,
+  "THB": 33.921018
  },
- "fx_time": "2026-11-29T00:02:31+00:00",
+ "fx_time": "2026-11-30T00:02:32+00:00",
  "fx_source": "ExchangeRate-API (open.er-api.com)",
  "fx_source_url": "https://open.er-api.com/v6/latest/USD",
  "fx_note_ru": "Справочный курс (mid-market), не курс обменника",
@@ -1013,6 +1013,14 @@
     "ru": "День рождения короля Пхумипона (День отца)"
    }
   ],
+  "2026-12-07": [
+   {
+    "country": "TH",
+    "name": "King Bhumibol's Birthday observed",
+    "type": "public_holiday",
+    "ru": "День рождения короля Пхумипона (День отца) (перенесённый выходной)"
+   }
+  ],
   "2026-12-06": [
    {
     "country": "DE",
@@ -1024,52 +1032,51 @@
     "name": "Second Advent Sunday",
     "type": "observance"
    }
-  ],
-  "2026-11-29": [
-   {
-    "country": "DE",
-    "name": "First Advent Sunday",
-    "type": "observance"
-   }
   ]
  },
  "sources": {
   "weather": {
    "name": "Open-Meteo forecast API (CC BY 4.0)",
    "url": "https://open-meteo.com/",
-   "ok": true,
+   "ok": false,
    "retrieved_at": "2026-11-29T09:23:46+00:00"
   },
   "holidays": {
    "name": "Google Calendar public holiday feeds",
    "url": "https://calendar.google.com/",
    "ok": true,
-   "retrieved_at": "2026-11-29T09:23:46+00:00"
+   "retrieved_at": "2026-11-30T10:33:44+00:00"
   },
   "fx": {
    "name": "ExchangeRate-API (open.er-api.com)",
    "url": "https://open.er-api.com/v6/latest/USD",
    "ok": true,
-   "retrieved_at": "2026-11-29T09:23:46+00:00"
+   "retrieved_at": "2026-11-30T10:33:44+00:00"
   },
   "ecb": {
    "name": "ECB euro reference rates",
    "url": "https://data.ecb.europa.eu/data/datasets/EXR",
    "ok": true,
-   "retrieved_at": "2026-11-29T09:23:46+00:00"
+   "retrieved_at": "2026-11-30T10:33:44+00:00"
   },
   "cbr": {
    "name": "Bank of Russia",
    "url": "https://www.cbr.ru/currency_base/dynamics/",
    "ok": true,
-   "retrieved_at": "2026-11-29T09:23:46+00:00"
+   "retrieved_at": "2026-11-30T10:33:44+00:00"
   },
   "brent": {
    "name": "FRED DCOILBRENTEU (U.S. EIA, Europe Brent spot FOB)",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "ok": true,
-   "retrieved_at": "2026-11-29T09:23:46+00:00"
+   "retrieved_at": "2026-11-30T10:33:44+00:00"
   }
  },
- "errors": []
+ "errors": [
+  {
+   "source": "weather",
+   "at": "2026-11-30T10:33:44+00:00",
+   "error": "https://api.open-meteo.com/v1/forecast: _ssl.c:1063: The handshake operation timed out"
+  }
+ ]
 }
