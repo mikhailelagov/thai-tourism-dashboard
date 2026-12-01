@@ -1,189 +1,196 @@
 {
- "built_at": "2026-11-30T10:34:57+00:00",
+ "built_at": "2026-12-01T18:04:29+00:00",
  "arrivals": {
   "source": "MOTS",
   "source_url": "https://www.mots.go.th/news/category/817",
-  "file_url": "https://www.mots.go.th/images/v2022_b33aa4d6-dfa5-4013-8355-2b8101643dcb.xlsx",
-  "published_at": "2026-11-02T07:15:28+00:00",
-  "retrieved_at": "2026-11-30T10:34:57+00:00",
-  "period": "2026-10",
+  "file_url": "https://www.mots.go.th/images/v2022_7f223ebc-5de1-4670-ba1e-f90f494bf43c.xlsx",
+  "published_at": "2026-12-01T07:41:41+00:00",
+  "retrieved_at": "2026-12-01T18:04:29+00:00",
+  "period": "2026-11",
   "status": "preliminary",
   "total": {
-   "value": 2265000,
-   "prev_year": 2573743,
-   "yoy_pct": -12.0
+   "value": 2814100,
+   "prev_year": 2914810,
+   "yoy_pct": -3.46
   },
   "ytd": {
    "from": "2026-01",
-   "to": "2026-10",
-   "value": 25464306,
-   "prev_year": 26689068,
-   "yoy_pct": -4.59
+   "to": "2026-11",
+   "value": 28278406,
+   "prev_year": 29603878,
+   "yoy_pct": -4.48
   },
   "markets": [
    {
-    "name": "China",
-    "ru": "Китай",
-    "value": 308942,
-    "prev_year": 357445,
-    "yoy_pct": -13.57
-   },
-   {
     "name": "Malaysia",
     "ru": "Малайзия",
-    "value": 276157,
-    "prev_year": 378143,
-    "yoy_pct": -26.97
+    "value": 307206,
+    "prev_year": 321869,
+    "yoy_pct": -4.56
    },
    {
-    "name": "India",
-    "ru": "Индия",
-    "value": 196980,
-    "prev_year": 213858,
-    "yoy_pct": -7.89
+    "name": "China",
+    "ru": "Китай",
+    "value": 272747,
+    "prev_year": 326974,
+    "yoy_pct": -16.58
    },
    {
     "name": "Russian Federation",
     "ru": "Россия",
-    "value": 143638,
-    "prev_year": 145764,
-    "yoy_pct": -1.46
+    "value": 224407,
+    "prev_year": 214523,
+    "yoy_pct": 4.61
+   },
+   {
+    "name": "India",
+    "ru": "Индия",
+    "value": 218157,
+    "prev_year": 236232,
+    "yoy_pct": -7.65
    },
    {
     "name": "The United States of America",
     "ru": "США",
-    "value": 83525,
-    "prev_year": 83929,
-    "yoy_pct": -0.48
-   },
-   {
-    "name": "Korea (Republic of)",
-    "ru": "Южная Корея",
-    "value": 83419,
-    "prev_year": 136382,
-    "yoy_pct": -38.83
-   },
-   {
-    "name": "Taiwan",
-    "ru": "Тайвань",
-    "value": 80673,
-    "prev_year": 83574,
-    "yoy_pct": -3.47
-   },
-   {
-    "name": "United Kingdom",
-    "ru": "Великобритания",
-    "value": 77227,
-    "prev_year": 78947,
-    "yoy_pct": -2.18
+    "value": 128602,
+    "prev_year": 122462,
+    "yoy_pct": 5.01
    },
    {
     "name": "Germany",
     "ru": "Германия",
-    "value": 71642,
-    "prev_year": 76709,
-    "yoy_pct": -6.61
+    "value": 115614,
+    "prev_year": 111382,
+    "yoy_pct": 3.8
    },
    {
-    "name": "Australia",
-    "ru": "Австралия",
-    "value": 70409,
-    "prev_year": 70055,
-    "yoy_pct": 0.51
+    "name": "United Kingdom",
+    "ru": "Великобритания",
+    "value": 106586,
+    "prev_year": 107976,
+    "yoy_pct": -1.29
    },
    {
     "name": "Japan",
     "ru": "Япония",
-    "value": 68923,
-    "prev_year": 73806,
-    "yoy_pct": -6.62
+    "value": 102177,
+    "prev_year": 108038,
+    "yoy_pct": -5.42
+   },
+   {
+    "name": "Korea (Republic of)",
+    "ru": "Южная Корея",
+    "value": 101389,
+    "prev_year": 130251,
+    "yoy_pct": -22.16
    },
    {
     "name": "Singapore",
     "ru": "Сингапур",
-    "value": 63554,
-    "prev_year": 77095,
-    "yoy_pct": -17.56
+    "value": 85454,
+    "prev_year": 89176,
+    "yoy_pct": -4.17
    },
    {
-    "name": "Laos",
-    "ru": "Лаос",
-    "value": 63136,
-    "prev_year": 60942,
-    "yoy_pct": 3.6
-   },
-   {
-    "name": "Myanmar",
-    "ru": "Мьянма",
-    "value": 55674,
-    "prev_year": 64152,
-    "yoy_pct": -13.22
-   },
-   {
-    "name": "Philippines",
-    "ru": "Филиппины",
-    "value": 53418,
-    "prev_year": 61299,
-    "yoy_pct": -12.86
+    "name": "Taiwan",
+    "ru": "Тайвань",
+    "value": 85326,
+    "prev_year": 78855,
+    "yoy_pct": 8.21
    },
    {
     "name": "France",
     "ru": "Франция",
-    "value": 51881,
-    "prev_year": 55383,
-    "yoy_pct": -6.32
+    "value": 73250,
+    "prev_year": 73123,
+    "yoy_pct": 0.17
+   },
+   {
+    "name": "Australia",
+    "ru": "Австралия",
+    "value": 71058,
+    "prev_year": 69202,
+    "yoy_pct": 2.68
+   },
+   {
+    "name": "Laos",
+    "ru": "Лаос",
+    "value": 67517,
+    "prev_year": 59282,
+    "yoy_pct": 13.89
+   },
+   {
+    "name": "Philippines",
+    "ru": "Филиппины",
+    "value": 63570,
+    "prev_year": 63665,
+    "yoy_pct": -0.15
+   },
+   {
+    "name": "Myanmar",
+    "ru": "Мьянма",
+    "value": 56966,
+    "prev_year": 65171,
+    "yoy_pct": -12.59
    },
    {
     "name": "Hong Kong (China)",
     "ru": "Гонконг (Китай)",
-    "value": 45616,
-    "prev_year": 50513,
-    "yoy_pct": -9.69
-   },
-   {
-    "name": "Vietnam",
-    "ru": "Вьетнам",
-    "value": 45242,
-    "prev_year": 46030,
-    "yoy_pct": -1.71
+    "value": 53473,
+    "prev_year": 51004,
+    "yoy_pct": 4.84
    },
    {
     "name": "Indonesia",
     "ru": "Индонезия",
-    "value": 39406,
-    "prev_year": 50086,
-    "yoy_pct": -21.32
+    "value": 51553,
+    "prev_year": 61872,
+    "yoy_pct": -16.68
+   },
+   {
+    "name": "Vietnam",
+    "ru": "Вьетнам",
+    "value": 47974,
+    "prev_year": 48067,
+    "yoy_pct": -0.19
+   },
+   {
+    "name": "Poland",
+    "ru": "Польша",
+    "value": 36688,
+    "prev_year": 36938,
+    "yoy_pct": -0.68
    },
    {
     "name": "Israel",
     "ru": "Израиль",
-    "value": 27442,
-    "prev_year": 34626,
-    "yoy_pct": -20.75
+    "value": 35059,
+    "prev_year": 28773,
+    "yoy_pct": 21.85
    },
    {
     "name": "Kazakhstan",
     "ru": "Казахстан",
-    "value": 14127,
-    "prev_year": 9566,
-    "yoy_pct": 47.68
+    "value": 21888,
+    "prev_year": 15007,
+    "yoy_pct": 45.85
    },
    {
     "name": "Ukraine",
     "ru": "Украина",
-    "value": 4258,
-    "prev_year": 4049,
-    "yoy_pct": 5.16
+    "value": 7037,
+    "prev_year": 5845,
+    "yoy_pct": 20.39
    }
   ],
-  "sha256": "b67d846b6dcbfa3294f7c1b35bc35f5277d8cdc58e5f57e531d1204530af35ab"
+  "sha256": "6488cc02bf3fae528a4cd7a1b2f0785c8882e3d685c724fa1ec752e4bc03c4e8"
  },
  "provinces": {
   "source": "MOTS",
   "source_url": "https://www.mots.go.th/news/category/820",
   "file_url": "https://www.mots.go.th/images/v2022_740a373d-1f68-4f33-b1e8-5f7c8fa82051.xlsx",
   "published_at": "2026-11-17T04:00:20+00:00",
-  "retrieved_at": "2026-11-30T10:34:57+00:00",
+  "retrieved_at": "2026-12-01T18:04:29+00:00",
   "period": "2026-10",
   "status": "preliminary",
   "sheet": "ต.ค.2569p",
@@ -301,36 +308,36 @@
   "source": "BOT",
   "source_url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875",
   "file_url": "https://app.bot.or.th/BTWS_STAT/statistics/DownloadFile.aspx?file=EC_EI_028_S2_ENG_ALL.XLSX",
-  "retrieved_at": "2026-11-30T10:34:57+00:00",
-  "published_at": "2026-11-30T14:30:00+07:00",
+  "retrieved_at": "2026-12-01T18:04:29+00:00",
+  "published_at": "2026-12-01T16:27:00+07:00",
   "latest_period": "2026-10",
-  "rows_written": 46,
-  "sha256": "c538695a7f07e54fb320b5698df80fae7a4b53f87d951f1e86d556f4cc62664f"
+  "rows_written": 12,
+  "sha256": "187961a4194c65e8e47d260269637e446466457c14d644235d24cd98049382c3"
  },
  "fx": {
   "ecb": {
    "source": "ECB",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "data_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.THB+USD+CNY+INR+KRW+MYR+GBP.EUR.SP00.A?lastNObservations=5&format=csvdata",
-   "retrieved_at": "2026-11-30T10:34:57+00:00",
-   "date": "2026-11-27",
+   "retrieved_at": "2026-12-01T18:04:29+00:00",
+   "date": "2026-12-01",
    "thb_per": {
-    "USD": 33.9299,
-    "EUR": 37.177,
-    "CNY": 5.09889,
-    "INR": 0.364824,
-    "KRW": 0.0254176,
-    "MYR": 8.23046,
-    "GBP": 44.5212
+    "USD": 33.8352,
+    "EUR": 36.904,
+    "CNY": 5.07683,
+    "INR": 0.365773,
+    "KRW": 0.0254888,
+    "MYR": 8.18652,
+    "GBP": 44.1737
    }
   },
   "cbr": {
    "source": "Bank of Russia",
    "source_url": "https://www.cbr.ru/currency_base/daily/",
    "data_url": "https://www.cbr.ru/scripts/XML_daily.asp",
-   "retrieved_at": "2026-11-30T10:34:57+00:00",
-   "date": "2026-11-28",
-   "rub_per_thb": 2.42158
+   "retrieved_at": "2026-12-01T18:04:29+00:00",
+   "date": "2026-12-02",
+   "rub_per_thb": 2.45105
   }
  },
  "errors": []
