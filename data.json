@@ -1,42 +1,24 @@
 {
- "built_at": "2026-12-04T02:31:24+00:00",
+ "built_at": "2026-12-05T09:45:14+00:00",
  "score_kind": "weather_calendar_model",
  "score_note_ru": "Модель условий из погоды, праздников, цены нефти и курсов валют, а не измерение спроса",
  "stale": false,
- "updated_at": "2026-12-04T02:31:24+00:00",
+ "updated_at": "2026-12-05T09:45:14+00:00",
  "regions": {
   "bangkok": [
-   {
-    "iso": "2026-12-04",
-    "tmax": 33,
-    "mm": 0.6,
-    "pop": 21,
-    "score": 47,
-    "parts": {
-     "weather": 47.5,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -0.5,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
    {
     "iso": "2026-12-05",
     "tmax": 33,
     "mm": 0.0,
-    "pop": 16,
+    "pop": 6,
     "score": 53,
     "parts": {
-     "weather": 47.7,
+     "weather": 47.9,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday",
@@ -48,16 +30,16 @@
    {
     "iso": "2026-12-06",
     "tmax": 33,
-    "mm": 1.5,
-    "pop": 76,
-    "score": 46,
+    "mm": 1.7,
+    "pop": 88,
+    "score": 45,
     "parts": {
-     "weather": 46.3,
+     "weather": 46.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -66,16 +48,16 @@
    {
     "iso": "2026-12-07",
     "tmax": 32,
-    "mm": 0.9,
-    "pop": 55,
-    "score": 52,
+    "mm": 2.5,
+    "pop": 63,
+    "score": 51,
     "parts": {
-     "weather": 46.8,
+     "weather": 46.4,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday observed",
@@ -86,17 +68,17 @@
    },
    {
     "iso": "2026-12-08",
-    "tmax": 33,
-    "mm": 3.0,
-    "pop": 67,
+    "tmax": 32,
+    "mm": 0.7,
+    "pop": 57,
     "score": 46,
     "parts": {
-     "weather": 46.2,
+     "weather": 46.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -104,17 +86,17 @@
    },
    {
     "iso": "2026-12-09",
-    "tmax": 33,
-    "mm": 2.4,
-    "pop": 75,
-    "score": 46,
+    "tmax": 34,
+    "mm": 2.1,
+    "pop": 82,
+    "score": 45,
     "parts": {
-     "weather": 46.2,
+     "weather": 46.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -122,17 +104,17 @@
    },
    {
     "iso": "2026-12-10",
-    "tmax": 33,
-    "mm": 3.6,
-    "pop": 69,
+    "tmax": 32,
+    "mm": 3.9,
+    "pop": 75,
     "score": 51,
     "parts": {
-     "weather": 46.1,
+     "weather": 45.9,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "Constitution Day",
@@ -143,17 +125,35 @@
    },
    {
     "iso": "2026-12-11",
-    "tmax": 33,
-    "mm": 2.8,
-    "pop": 57,
+    "tmax": 32,
+    "mm": 1.4,
+    "pop": 47,
     "score": 46,
     "parts": {
-     "weather": 46.4,
+     "weather": 46.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-12",
+    "tmax": 33,
+    "mm": 1.0,
+    "pop": 43,
+    "score": 46,
+    "parts": {
+     "weather": 47.0,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 0.0,
+     "fuel": -0.5,
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -162,36 +162,18 @@
   ],
   "pattaya": [
    {
-    "iso": "2026-12-04",
-    "tmax": 32,
-    "mm": 0.2,
-    "pop": 47,
-    "score": 28,
-    "parts": {
-     "weather": 28.3,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -0.5,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-05",
     "tmax": 32,
-    "mm": 0.1,
-    "pop": 14,
-    "score": 35,
+    "mm": 0.6,
+    "pop": 40,
+    "score": 34,
     "parts": {
-     "weather": 29.5,
+     "weather": 28.4,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday",
@@ -203,16 +185,16 @@
    {
     "iso": "2026-12-06",
     "tmax": 31,
-    "mm": 0.1,
-    "pop": 57,
-    "score": 27,
+    "mm": 1.0,
+    "pop": 67,
+    "score": 26,
     "parts": {
-     "weather": 28.0,
+     "weather": 27.4,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -220,17 +202,17 @@
    },
    {
     "iso": "2026-12-07",
-    "tmax": 31,
-    "mm": 1.8,
-    "pop": 77,
+    "tmax": 30,
+    "mm": 2.9,
+    "pop": 74,
     "score": 32,
     "parts": {
-     "weather": 26.8,
+     "weather": 26.5,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday observed",
@@ -242,16 +224,16 @@
    {
     "iso": "2026-12-08",
     "tmax": 31,
-    "mm": 2.1,
-    "pop": 96,
+    "mm": 1.7,
+    "pop": 89,
     "score": 25,
     "parts": {
-     "weather": 26.0,
+     "weather": 26.4,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -260,16 +242,16 @@
    {
     "iso": "2026-12-09",
     "tmax": 31,
-    "mm": 3.6,
+    "mm": 3.9,
     "pop": 100,
-    "score": 25,
+    "score": 24,
     "parts": {
-     "weather": 25.3,
+     "weather": 25.2,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -278,16 +260,16 @@
    {
     "iso": "2026-12-10",
     "tmax": 30,
-    "mm": 5.4,
-    "pop": 92,
+    "mm": 6.3,
+    "pop": 96,
     "score": 30,
     "parts": {
-     "weather": 24.9,
+     "weather": 24.5,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "Constitution Day",
@@ -298,17 +280,35 @@
    },
    {
     "iso": "2026-12-11",
-    "tmax": 32,
-    "mm": 1.8,
-    "pop": 94,
-    "score": 26,
+    "tmax": 31,
+    "mm": 2.4,
+    "pop": 86,
+    "score": 25,
     "parts": {
      "weather": 26.2,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-12",
+    "tmax": 31,
+    "mm": 1.8,
+    "pop": 76,
+    "score": 26,
+    "parts": {
+     "weather": 26.8,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 0.0,
+     "fuel": -0.5,
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -317,36 +317,18 @@
   ],
   "phuket": [
    {
-    "iso": "2026-12-04",
-    "tmax": 30,
-    "mm": 1.2,
-    "pop": 73,
-    "score": 38,
-    "parts": {
-     "weather": 38.2,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -0.5,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-05",
     "tmax": 30,
-    "mm": 1.0,
-    "pop": 67,
-    "score": 44,
+    "mm": 1.5,
+    "pop": 42,
+    "score": 45,
     "parts": {
-     "weather": 38.6,
+     "weather": 39.4,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday",
@@ -358,16 +340,16 @@
    {
     "iso": "2026-12-06",
     "tmax": 30,
-    "mm": 5.8,
-    "pop": 67,
-    "score": 36,
+    "mm": 3.4,
+    "pop": 65,
+    "score": 37,
     "parts": {
-     "weather": 36.3,
+     "weather": 37.5,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -376,8 +358,8 @@
    {
     "iso": "2026-12-07",
     "tmax": 30,
-    "mm": 3.7,
-    "pop": 76,
+    "mm": 3.6,
+    "pop": 77,
     "score": 42,
     "parts": {
      "weather": 36.9,
@@ -385,7 +367,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday observed",
@@ -397,16 +379,16 @@
    {
     "iso": "2026-12-08",
     "tmax": 30,
-    "mm": 4.6,
-    "pop": 69,
+    "mm": 2.4,
+    "pop": 82,
     "score": 36,
     "parts": {
-     "weather": 36.8,
+     "weather": 37.2,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -414,17 +396,17 @@
    },
    {
     "iso": "2026-12-09",
-    "tmax": 30,
-    "mm": 3.3,
-    "pop": 66,
-    "score": 37,
+    "tmax": 31,
+    "mm": 0.7,
+    "pop": 63,
+    "score": 38,
     "parts": {
-     "weather": 37.5,
+     "weather": 38.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -432,17 +414,17 @@
    },
    {
     "iso": "2026-12-10",
-    "tmax": 30,
-    "mm": 2.4,
-    "pop": 76,
-    "score": 43,
+    "tmax": 31,
+    "mm": 3.9,
+    "pop": 79,
+    "score": 42,
     "parts": {
-     "weather": 37.5,
+     "weather": 36.7,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "Constitution Day",
@@ -454,16 +436,34 @@
    {
     "iso": "2026-12-11",
     "tmax": 30,
-    "mm": 3.6,
-    "pop": 76,
-    "score": 36,
+    "mm": 6.4,
+    "pop": 84,
+    "score": 34,
     "parts": {
-     "weather": 36.9,
+     "weather": 35.3,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-12",
+    "tmax": 30,
+    "mm": 6.6,
+    "pop": 86,
+    "score": 34,
+    "parts": {
+     "weather": 35.1,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 0.0,
+     "fuel": -0.5,
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -472,36 +472,18 @@
   ],
   "krabi": [
    {
-    "iso": "2026-12-04",
-    "tmax": 30,
-    "mm": 8.0,
-    "pop": 93,
-    "score": 35,
-    "parts": {
-     "weather": 35.4,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -0.5,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-05",
-    "tmax": 31,
-    "mm": 1.9,
-    "pop": 75,
-    "score": 45,
+    "tmax": 32,
+    "mm": 8.2,
+    "pop": 73,
+    "score": 41,
     "parts": {
-     "weather": 39.4,
+     "weather": 36.2,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday",
@@ -512,17 +494,17 @@
    },
    {
     "iso": "2026-12-06",
-    "tmax": 31,
-    "mm": 5.4,
-    "pop": 97,
+    "tmax": 32,
+    "mm": 4.6,
+    "pop": 95,
     "score": 36,
     "parts": {
-     "weather": 36.5,
+     "weather": 37.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -531,16 +513,16 @@
    {
     "iso": "2026-12-07",
     "tmax": 31,
-    "mm": 10.1,
+    "mm": 5.9,
     "pop": 100,
-    "score": 39,
+    "score": 41,
     "parts": {
-     "weather": 33.9,
+     "weather": 36.1,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday observed",
@@ -552,16 +534,16 @@
    {
     "iso": "2026-12-08",
     "tmax": 32,
-    "mm": 5.7,
-    "pop": 84,
-    "score": 36,
+    "mm": 1.5,
+    "pop": 91,
+    "score": 38,
     "parts": {
-     "weather": 37.0,
+     "weather": 38.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -570,16 +552,16 @@
    {
     "iso": "2026-12-09",
     "tmax": 32,
-    "mm": 5.1,
+    "mm": 7.2,
     "pop": 92,
-    "score": 36,
+    "score": 35,
     "parts": {
-     "weather": 36.9,
+     "weather": 35.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -588,16 +570,16 @@
    {
     "iso": "2026-12-10",
     "tmax": 32,
-    "mm": 4.2,
-    "pop": 92,
-    "score": 43,
+    "mm": 4.8,
+    "pop": 94,
+    "score": 42,
     "parts": {
-     "weather": 37.4,
+     "weather": 37.0,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "Constitution Day",
@@ -609,16 +591,34 @@
    {
     "iso": "2026-12-11",
     "tmax": 31,
-    "mm": 6.6,
-    "pop": 92,
-    "score": 36,
+    "mm": 8.4,
+    "pop": 96,
+    "score": 34,
     "parts": {
-     "weather": 36.1,
+     "weather": 35.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-12",
+    "tmax": 30,
+    "mm": 11.4,
+    "pop": 94,
+    "score": 33,
+    "parts": {
+     "weather": 33.5,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 0.0,
+     "fuel": -0.5,
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -627,36 +627,18 @@
   ],
   "samui": [
    {
-    "iso": "2026-12-04",
-    "tmax": 28,
-    "mm": 4.5,
-    "pop": 90,
-    "score": 38,
-    "parts": {
-     "weather": 38.5,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -0.5,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-05",
-    "tmax": 29,
-    "mm": 4.2,
-    "pop": 49,
-    "score": 46,
+    "tmax": 30,
+    "mm": 1.8,
+    "pop": 44,
+    "score": 47,
     "parts": {
-     "weather": 40.6,
+     "weather": 42.0,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday",
@@ -668,16 +650,16 @@
    {
     "iso": "2026-12-06",
     "tmax": 29,
-    "mm": 0.5,
-    "pop": 45,
-    "score": 42,
+    "mm": 1.7,
+    "pop": 56,
+    "score": 41,
     "parts": {
-     "weather": 42.6,
+     "weather": 41.5,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -685,17 +667,17 @@
    },
    {
     "iso": "2026-12-07",
-    "tmax": 30,
-    "mm": 1.6,
-    "pop": 53,
+    "tmax": 29,
+    "mm": 1.2,
+    "pop": 59,
     "score": 47,
     "parts": {
-     "weather": 41.7,
+     "weather": 41.6,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday observed",
@@ -707,16 +689,16 @@
    {
     "iso": "2026-12-08",
     "tmax": 30,
-    "mm": 0.0,
-    "pop": 70,
+    "mm": 0.9,
+    "pop": 55,
     "score": 41,
     "parts": {
-     "weather": 41.7,
+     "weather": 41.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -725,16 +707,16 @@
    {
     "iso": "2026-12-09",
     "tmax": 29,
-    "mm": 2.7,
-    "pop": 59,
-    "score": 40,
+    "mm": 0.6,
+    "pop": 56,
+    "score": 41,
     "parts": {
-     "weather": 40.8,
+     "weather": 42.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -743,16 +725,16 @@
    {
     "iso": "2026-12-10",
     "tmax": 29,
-    "mm": 4.8,
-    "pop": 85,
+    "mm": 3.7,
+    "pop": 80,
     "score": 44,
     "parts": {
-     "weather": 38.6,
+     "weather": 39.3,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "Constitution Day",
@@ -763,17 +745,35 @@
    },
    {
     "iso": "2026-12-11",
-    "tmax": 29,
-    "mm": 10.2,
-    "pop": 88,
-    "score": 35,
+    "tmax": 28,
+    "mm": 8.7,
+    "pop": 80,
+    "score": 36,
     "parts": {
-     "weather": 35.7,
+     "weather": 36.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-12",
+    "tmax": 28,
+    "mm": 14.0,
+    "pop": 92,
+    "score": 33,
+    "parts": {
+     "weather": 33.6,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 0.0,
+     "fuel": -0.5,
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -782,24 +782,6 @@
   ],
   "chiangmai": [
    {
-    "iso": "2026-12-04",
-    "tmax": 29,
-    "mm": 0.0,
-    "pop": 0,
-    "score": 37,
-    "parts": {
-     "weather": 38.0,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -0.5,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-05",
     "tmax": 30,
     "mm": 0.0,
@@ -811,7 +793,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday",
@@ -822,7 +804,7 @@
    },
    {
     "iso": "2026-12-06",
-    "tmax": 30,
+    "tmax": 29,
     "mm": 0.0,
     "pop": 0,
     "score": 37,
@@ -832,7 +814,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -850,7 +832,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "King Bhumibol's Birthday observed",
@@ -871,7 +853,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -879,7 +861,7 @@
    },
    {
     "iso": "2026-12-09",
-    "tmax": 30,
+    "tmax": 29,
     "mm": 0.0,
     "pop": 0,
     "score": 37,
@@ -889,7 +871,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -907,7 +889,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
     },
     "event": {
      "en": "Constitution Day",
@@ -928,7 +910,25 @@
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -0.5,
-     "fx": -0.1
+     "fx": -0.4
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-12",
+    "tmax": 30,
+    "mm": 0.0,
+    "pop": 4,
+    "score": 37,
+    "parts": {
+     "weather": 37.9,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 0.0,
+     "fuel": -0.5,
+     "fx": -0.4
     },
     "event": null,
     "missing": false,
@@ -938,17 +938,17 @@
  },
  "fx": {
   "USD": 1,
-  "AUD": 1.510229,
-  "CNY": 6.673478,
-  "EUR": 0.924132,
-  "GBP": 0.770898,
-  "INR": 93.087307,
-  "KRW": 1319.701788,
-  "MYR": 4.167902,
-  "RUB": 82.716219,
-  "THB": 33.839513
+  "AUD": 1.518887,
+  "CNY": 6.68063,
+  "EUR": 0.923803,
+  "GBP": 0.770747,
+  "INR": 93.068061,
+  "KRW": 1318.70809,
+  "MYR": 4.185888,
+  "RUB": 82.76766,
+  "THB": 33.988899
  },
- "fx_time": "2026-12-04T00:02:32+00:00",
+ "fx_time": "2026-12-05T00:02:31+00:00",
  "fx_source": "ExchangeRate-API (open.er-api.com)",
  "fx_source_url": "https://open.er-api.com/v6/latest/USD",
  "fx_note_ru": "Справочный курс (mid-market), не курс обменника",
@@ -959,76 +959,76 @@
   "brent_source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
   "brent_delta": 0.013,
   "usdthb": 34.055,
-  "usdthb_date": "2026-12-02",
-  "usdthb_delta": 0.0025,
+  "usdthb_date": "2026-12-04",
   "usdthb_source": "ECB euro reference rates (cross via EUR)",
+  "usdthb_delta": 0.0044,
   "purchasing_power": {
-   "RUB": {
-    "name": "Россия",
-    "share": 7.97,
-    "thb": 0.410113,
-    "delta": -0.0011,
-    "date": "2026-12-04",
-    "source": "Bank of Russia"
-   },
    "CNY": {
     "name": "Китай",
     "share": 9.69,
-    "thb": 5.112992,
-    "delta": 0.0081,
-    "date": "2026-12-02",
+    "thb": 5.105276,
+    "delta": 0.0061,
+    "date": "2026-12-04",
     "source": "ECB"
    },
    "MYR": {
     "name": "Малайзия",
     "share": 10.92,
-    "thb": 8.180289,
-    "delta": -0.0097,
-    "date": "2026-12-02",
+    "thb": 8.131535,
+    "delta": -0.014,
+    "date": "2026-12-04",
     "source": "ECB"
+   },
+   "RUB": {
+    "name": "Россия",
+    "share": 7.97,
+    "thb": 0.407709,
+    "delta": -0.0066,
+    "date": "2026-12-05",
+    "source": "Bank of Russia"
    },
    "INR": {
     "name": "Индия",
     "share": 7.75,
-    "thb": 0.366225,
-    "delta": 0.013,
-    "date": "2026-12-02",
+    "thb": 0.366266,
+    "delta": 0.0108,
+    "date": "2026-12-04",
     "source": "ECB"
    },
    "KRW": {
     "name": "Южная Корея",
     "share": 3.6,
-    "thb": 0.025656,
-    "delta": 0.0164,
-    "date": "2026-12-02",
+    "thb": 0.025802,
+    "delta": 0.0204,
+    "date": "2026-12-04",
     "source": "ECB"
    },
    "GBP": {
     "name": "Британия",
     "share": 3.79,
-    "thb": 44.336511,
-    "delta": -0.0093,
-    "date": "2026-12-02",
+    "thb": 44.097443,
+    "delta": -0.0123,
+    "date": "2026-12-04",
     "source": "ECB"
    },
    "EUR": {
     "name": "Еврозона",
     "share": 6.71,
-    "thb": 36.97,
-    "delta": -0.011,
-    "date": "2026-12-02",
+    "thb": 36.783,
+    "delta": -0.0136,
+    "date": "2026-12-04",
     "source": "ECB"
    },
    "AUD": {
     "name": "Австралия",
     "share": 2.53,
-    "thb": 22.561943,
-    "delta": -0.0155,
-    "date": "2026-12-02",
+    "thb": 22.368645,
+    "delta": -0.0195,
+    "date": "2026-12-04",
     "source": "ECB"
    }
   },
-  "pp_composite": -0.0005,
+  "pp_composite": -0.0033,
   "weights": {
    "kind": "arrivals_share_pct",
    "unit": "% of international arrivals",
@@ -1083,44 +1083,38 @@
    "name": "Open-Meteo forecast API (CC BY 4.0)",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "retrieved_at": "2026-12-04T02:31:24+00:00"
+   "retrieved_at": "2026-12-05T09:45:14+00:00"
   },
   "holidays": {
    "name": "Google Calendar public holiday feeds",
    "url": "https://calendar.google.com/",
    "ok": true,
-   "retrieved_at": "2026-12-04T02:31:24+00:00"
+   "retrieved_at": "2026-12-05T09:45:14+00:00"
   },
   "fx": {
    "name": "ExchangeRate-API (open.er-api.com)",
    "url": "https://open.er-api.com/v6/latest/USD",
    "ok": true,
-   "retrieved_at": "2026-12-04T02:31:24+00:00"
+   "retrieved_at": "2026-12-05T09:45:14+00:00"
   },
   "ecb": {
    "name": "ECB euro reference rates",
    "url": "https://data.ecb.europa.eu/data/datasets/EXR",
-   "ok": false,
-   "retrieved_at": "2026-12-02T23:20:48+00:00"
+   "ok": true,
+   "retrieved_at": "2026-12-05T09:45:14+00:00"
   },
   "cbr": {
    "name": "Bank of Russia",
    "url": "https://www.cbr.ru/currency_base/dynamics/",
    "ok": true,
-   "retrieved_at": "2026-12-04T02:31:24+00:00"
+   "retrieved_at": "2026-12-05T09:45:14+00:00"
   },
   "brent": {
    "name": "FRED DCOILBRENTEU (U.S. EIA, Europe Brent spot FOB)",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "ok": true,
-   "retrieved_at": "2026-12-04T02:31:24+00:00"
+   "retrieved_at": "2026-12-05T09:45:14+00:00"
   }
  },
- "errors": [
-  {
-   "source": "ecb",
-   "at": "2026-12-04T02:31:24+00:00",
-   "error": "https://data-api.ecb.europa.eu/service/data/EXR/D.THB+USD+CNY+INR+KRW+MYR+GBP+AUD.EUR.SP00.A: HTTP 503"
-  }
- ]
+ "errors": []
 }
