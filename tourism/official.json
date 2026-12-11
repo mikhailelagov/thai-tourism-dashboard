@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-10T15:57:46+00:00",
+ "built_at": "2026-12-11T17:07:03+00:00",
  "arrivals": {
   "source": "MOTS",
   "source_url": "https://www.mots.go.th/news/category/817",
   "file_url": "https://www.mots.go.th/images/v2022_7f223ebc-5de1-4670-ba1e-f90f494bf43c.xlsx",
   "published_at": "2026-12-01T07:41:41+00:00",
-  "retrieved_at": "2026-12-10T15:57:46+00:00",
+  "retrieved_at": "2026-12-11T17:07:03+00:00",
   "period": "2026-11",
   "status": "preliminary",
   "total": {
@@ -190,7 +190,7 @@
   "source_url": "https://www.mots.go.th/news/category/820",
   "file_url": "https://www.mots.go.th/images/v2022_740a373d-1f68-4f33-b1e8-5f7c8fa82051.xlsx",
   "published_at": "2026-11-17T04:00:20+00:00",
-  "retrieved_at": "2026-12-10T15:57:46+00:00",
+  "retrieved_at": "2026-12-11T17:07:03+00:00",
   "period": "2026-10",
   "status": "preliminary",
   "sheet": "ต.ค.2569p",
@@ -308,7 +308,7 @@
   "source": "BOT",
   "source_url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875",
   "file_url": "https://app.bot.or.th/BTWS_STAT/statistics/DownloadFile.aspx?file=EC_EI_028_S2_ENG_ALL.XLSX",
-  "retrieved_at": "2026-12-10T15:57:46+00:00",
+  "retrieved_at": "2026-12-11T17:07:03+00:00",
   "published_at": "2026-12-01T16:27:00+07:00",
   "latest_period": "2026-10",
   "rows_written": 0,
@@ -319,25 +319,25 @@
    "source": "ECB",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "data_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.THB+USD+CNY+INR+KRW+MYR+GBP.EUR.SP00.A?lastNObservations=5&format=csvdata",
-   "retrieved_at": "2026-12-10T15:57:46+00:00",
-   "date": "2026-12-10",
+   "retrieved_at": "2026-12-11T17:07:03+00:00",
+   "date": "2026-12-11",
    "thb_per": {
-    "USD": 33.8701,
-    "EUR": 36.766,
-    "CNY": 5.07628,
-    "INR": 0.365072,
-    "KRW": 0.0256157,
-    "MYR": 8.16732,
-    "GBP": 44.0744
+    "USD": 33.9603,
+    "EUR": 36.745,
+    "CNY": 5.08342,
+    "INR": 0.367435,
+    "KRW": 0.0256207,
+    "MYR": 8.13807,
+    "GBP": 44.0034
    }
   },
   "cbr": {
    "source": "Bank of Russia",
    "source_url": "https://www.cbr.ru/currency_base/daily/",
    "data_url": "https://www.cbr.ru/scripts/XML_daily.asp",
-   "retrieved_at": "2026-12-10T15:57:46+00:00",
-   "date": "2026-12-11",
-   "rub_per_thb": 2.44373
+   "retrieved_at": "2026-12-11T17:07:03+00:00",
+   "date": "2026-12-12",
+   "rub_per_thb": 2.43411
   }
  },
  "errors": []
