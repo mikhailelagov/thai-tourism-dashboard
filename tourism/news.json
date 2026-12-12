@@ -1,7 +1,205 @@
 {
- "built_at": "2026-12-11T17:07:14+00:00",
+ "built_at": "2026-12-12T16:04:05+00:00",
  "window_days": 10,
  "items": [
+  {
+   "source": "Khaosod English",
+   "title": "Foreign motorcyclist killed in collision with truck in Chonburi",
+   "url": "https://www.khaosodenglish.com/news/2026/12/12/foreign-motorcyclist-killed-in-collision-with-truck-in-chonburi/",
+   "published_at": "2026-12-12T10:51:50+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Health Ministry orders nationwide response to PM2.5 pollution, urges public to limit outdoor activities",
+   "url": "https://www.khaosodenglish.com/news/2026/12/12/health-ministry-orders-nationwide-response-to-pm2-5-pollution-urges-public-to-limit-outdoor-activities/",
+   "published_at": "2026-12-12T10:12:22+00:00",
+   "lang": "en",
+   "topics": [
+    "weather"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Man arrested for fatally shooting stepfather in front of monks in Udon Thani",
+   "url": "https://www.khaosodenglish.com/news/2026/12/12/man-arrested-for-fatally-shooting-stepfather-in-front-of-monks-in-udon-thani/",
+   "published_at": "2026-12-12T09:45:08+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Sugarcane truck crashes into four vehicles at red light in Nakhon Ratchasima",
+   "url": "https://www.khaosodenglish.com/news/2026/12/12/sugarcane-truck-crashes-into-four-vehicles-at-red-light-in-nakhon-ratchasima/",
+   "published_at": "2026-12-12T09:15:23+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Phuket News",
+   "title": "Swedes seriously injured as motorbike struck by truck",
+   "url": "https://www.thephuketnews.com/swedes-seriously-injured-as-motorbike-struck-by-truck-102477.php",
+   "published_at": "2026-12-12T08:29:00+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "2 travel firms report 17.56m baht loss over Tomorrowland tickets in Pattaya",
+   "url": "https://thethaiger.com/news/pattaya/tomorrowland-ticket-complaint-pattaya-travel-firms",
+   "published_at": "2026-12-12T08:00:45+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "South Korean man detained over woman’s death at luxury Pattaya condo",
+   "url": "https://www.khaosodenglish.com/news/2026/12/12/south-korean-man-detained-over-womans-death-at-luxury-pattaya-condo/",
+   "published_at": "2026-12-12T07:22:24+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Tomorrowland Thailand makes its historic debut in Asia in Pattaya with Martin Garrix headlining the first MainStage night",
+   "url": "https://thepattayanews.com/2026/12/12/tomorrowland-thailand-makes-its-historic-debut-in-asia-in-pattaya-with-martin-garrix-headlining-the-first-mainstage-night/",
+   "published_at": "2026-12-12T07:08:24+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Malaysia makes no commitment on US$1.2bn AirAsia loan guarantee",
+   "url": "https://www.nationthailand.com/news/asean/40074556",
+   "published_at": "2026-12-12T06:48:00+00:00",
+   "lang": "en",
+   "topics": [
+    "flights"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "South Korean man held after decomposing body found in Pattaya condo",
+   "url": "https://thethaiger.com/news/pattaya/south-korean-man-held-body-found-pattaya-condo",
+   "published_at": "2026-12-12T06:00:21+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "TAT Newsroom",
+   "title": "Thailand makes history with the debut of Tomorrowland Thailand 2026",
+   "url": "https://www.tatnews.org/2026/12/thailand-makes-history-with-the-debut-of-tomorrowland-thailand-2026/",
+   "published_at": "2026-12-12T05:47:57+00:00",
+   "lang": "en",
+   "topics": [],
+   "official": true
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Anutin rules out border reopening as Thailand and Cambodia pursue bilateral talks",
+   "url": "https://www.khaosodenglish.com/politics/2026/12/12/anutin-rules-out-border-reopening-as-thailand-and-cambodia-pursue-bilateral-talks/",
+   "published_at": "2026-12-12T04:38:44+00:00",
+   "lang": "en",
+   "topics": [
+    "entry_rules"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Anutin rules out border reopening as Thailand pursues Cambodia talks",
+   "url": "https://www.nationthailand.com/news/politics/40074551",
+   "published_at": "2026-12-12T04:27:00+00:00",
+   "lang": "en",
+   "topics": [
+    "entry_rules"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "HRH Princess Sirindhorn joins second full rehearsal of Queen Sirikit’s funeral processions on Dec 12",
+   "url": "https://www.nationthailand.com/news/general/40074550",
+   "published_at": "2026-12-12T04:03:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Tomorrowland pushes central Pattaya hotel occupancy to 90%",
+   "url": "https://thethaiger.com/news/pattaya/tomorrowland-pattaya-hotel-occupancy-90-percent",
+   "published_at": "2026-12-12T04:00:13+00:00",
+   "lang": "en",
+   "topics": [
+    "statistics",
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Wild gaur killed by van while crossing road in Pak Chong",
+   "url": "https://www.khaosodenglish.com/news/2026/12/12/wild-gaur-killed-by-van-while-crossing-road-in-pak-chong/",
+   "published_at": "2026-12-12T03:36:38+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Bangkok police close roads in three stages for Dec 12 royal procession rehearsal",
+   "url": "https://www.nationthailand.com/news/general/40074548",
+   "published_at": "2026-12-12T02:59:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Father Ray Special Education School in Pattaya Holds Fifth Ratchaphruek Games to Promote Health and Learning Beyond the Classroom",
+   "url": "https://thepattayanews.com/2026/12/12/father-ray-special-education-school-in-pattaya-holds-fifth-ratchaphruek-games-to-promote-health-and-learning-beyond-the-classroom/",
+   "published_at": "2026-12-11T18:38:23+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
   {
    "source": "The Pattaya News",
    "title": "Tomorrowland Thailand 2026 Welcomes Thai and International Festivalgoers on Opening Day in Pattaya",
@@ -57,6 +255,18 @@
    "topics": [
     "events",
     "alcohol"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Phuket News",
+   "title": "PHUKET XTRA: VIDEO: Phuket Seeks Navy Land For Garbage Crisis, Chinese Tourist Arrivals DROP || Dec 11",
+   "url": "https://www.thephuketnews.com/phuket-xtra-video-phuket-seeks-navy-land-for-garbage-crisis-chinese-tourist-arrivals-drop-dec-11-102469.php",
+   "published_at": "2026-12-11T10:29:00+00:00",
+   "lang": "en",
+   "topics": [
+    "statistics",
+    "phuket"
    ],
    "official": false
   },
@@ -215,7 +425,7 @@
    "source": "The Phuket News",
    "title": "Phuket officials ‘find’ more illegal jet skis as campaign continues",
    "url": "https://www.thephuketnews.com/phuket-officials-find-more-illegal-jet-skis-as-campaign-continues-102473.php",
-   "published_at": "2026-12-11T06:51:00+00:00",
+   "published_at": "2026-12-11T06:53:00+00:00",
    "lang": "en",
    "topics": [
     "safety",
@@ -236,13 +446,13 @@
    "official": false
   },
   {
-   "source": "Nation Thailand",
-   "title": "El Niño expected to persist into 2027 as Thailand faces drought risk",
-   "url": "https://www.nationthailand.com/sustaination/40074519",
-   "published_at": "2026-12-11T06:24:00+00:00",
+   "source": "The Thaiger",
+   "title": "German fugitive wanted over child pornography caught in Pattaya",
+   "url": "https://thethaiger.com/news/pattaya/german-fugitive-child-pornography-caught-pattaya",
+   "published_at": "2026-12-11T06:33:26+00:00",
    "lang": "en",
    "topics": [
-    "weather"
+    "pattaya"
    ],
    "official": false
   },
@@ -250,7 +460,7 @@
    "source": "The Phuket News",
    "title": "Rawai bar raided over alleged unlicensed operation",
    "url": "https://www.thephuketnews.com/rawai-bar-raided-over-alleged-unlicensed-operation-102472.php",
-   "published_at": "2026-12-11T06:19:00+00:00",
+   "published_at": "2026-12-11T06:25:00+00:00",
    "lang": "en",
    "topics": [
     "alcohol",
@@ -319,11 +529,22 @@
    "source": "The Phuket News",
    "title": "SAS launches direct Copenhagen-Phuket flights",
    "url": "https://www.thephuketnews.com/sas-launches-direct-copenhagen-phuket-flights-102471.php",
-   "published_at": "2026-12-11T02:59:00+00:00",
+   "published_at": "2026-12-11T03:05:00+00:00",
    "lang": "en",
    "topics": [
     "flights",
     "phuket"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Phuket News",
+   "title": "Tomorrowland Thailand gears up for festival amid tight security",
+   "url": "https://www.thephuketnews.com/tomorrowland-thailand-gears-up-for-festival-amid-tight-security-102458.php",
+   "published_at": "2026-12-11T03:00:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
    ],
    "official": false
   },
@@ -347,18 +568,6 @@
    "lang": "en",
    "topics": [
     "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Phuket News",
-   "title": "PHUKET XTRA: VIDEO: Phuket Seeks Navy Land For Garbage Crisis, Chinese Tourist Arrivals DROP || Dec 11",
-   "url": "https://www.thephuketnews.com/phuket-xtra-video-phuket-seeks-navy-land-for-garbage-crisis-chinese-tourist-arrivals-drop-dec-11-102469.php",
-   "published_at": "2026-12-10T14:12:00+00:00",
-   "lang": "en",
-   "topics": [
-    "statistics",
-    "phuket"
    ],
    "official": false
   },
@@ -463,17 +672,6 @@
    "topics": [
     "flights",
     "safety"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Phuket News",
-   "title": "Tomorrowland Thailand gears up for festival amid tight security",
-   "url": "https://www.thephuketnews.com/tomorrowland-thailand-gears-up-for-festival-amid-tight-security-102458.php",
-   "published_at": "2026-12-10T05:20:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
    ],
    "official": false
   },
@@ -1552,18 +1750,6 @@
    "official": true
   },
   {
-   "source": "The Pattaya News",
-   "title": "38th Eastern Region and Bangkok Vocational Student Conference Opens at Nong Nooch World Pattaya",
-   "url": "https://thepattayanews.com/2026/12/04/38th-eastern-region-and-bangkok-vocational-student-conference-opens-at-nong-nooch-world-pattaya/",
-   "published_at": "2026-12-04T13:36:16+00:00",
-   "lang": "en",
-   "topics": [
-    "pattaya",
-    "bangkok"
-   ],
-   "official": false
-  },
-  {
    "source": "Pattaya City Hall",
    "title": "พัทยาตอกย้ำเมืองท่องเที่ยวเพื่อทุกคน! รองบอยร่วมเวทีระดับประเทศ เปิด 10 เส้นทางท่องเที่ยวเพื่อคนทั้งมวล",
    "url": "https://pattaya.go.th/2026/12/04/%f0%9f%a9%b5-%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%95%e0%b8%ad%e0%b8%81%e0%b8%a2%e0%b9%89%e0%b8%b3%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%97%e0%b9%88%e0%b8%ad%e0%b8%87/",
@@ -2093,200 +2279,6 @@
     "bangkok"
    ],
    "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Thailand plans toll waivers and safety checks for New Year travel",
-   "url": "https://www.nationthailand.com/news/general/40074191",
-   "published_at": "2026-12-02T11:04:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "safety"
-   ],
-   "official": false
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Suki Teenoi offers 50% discount to celebrate Chud Thai’s UNESCO recognition",
-   "url": "https://www.khaosodenglish.com/tech/2026/12/02/suki-teenoi-offers-50-discount-to-celebrate-chud-thais-unesco-recognition/",
-   "published_at": "2026-12-02T10:46:27+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Thailand seeks 20% airfare cuts on 20,000 seats for New Year travel",
-   "url": "https://www.nationthailand.com/news/general/40074184",
-   "published_at": "2026-12-02T10:01:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Pattaya News",
-   "title": "Banglamung Village Headmen Wear Thai Dress at Monthly Meeting to Support UNESCO Bid, Review New Year Checkpoints and Nominee Businesses",
-   "url": "https://thepattayanews.com/2026/12/02/banglamung-village-headmen-wear-thai-dress-at-monthly-meeting-to-support-unesco-bid-review-new-year-checkpoints-and-nominee-businesses/",
-   "published_at": "2026-12-02T09:42:32+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "พัทยาแจ้งปิดการจราจรชั่วคราว ทางหลวงหมายเลข 3 ช่วงแยกกระทิงลาย เริ่ม 1 ธ.ค. นี้ เพื่อก่อสร้างทางแยกต่างระดับ",
-   "url": "https://pattaya.go.th/2026/12/02/%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%88%e0%b8%a3%e0%b8%b2%e0%b8%88%e0%b8%a3%e0%b8%8a%e0%b8%b1/",
-   "published_at": "2026-12-02T09:39:48+00:00",
-   "lang": "th",
-   "topics": [
-    "events",
-    "pattaya"
-   ],
-   "official": true
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "นายกเมืองพัทยาหารือ MONO อัปเดตความพร้อมจัดงาน Pattaya Countdown 2027 เน้นแก้ไขปัญหาปีก่อน ดูแลความสะอาดและอำนวยความสะดวกนักท่องเที่ยว",
-   "url": "https://pattaya.go.th/2026/12/02/%f0%9f%8e%86-%e0%b8%99%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%b7%e0%b8%ad-mono-%e0%b8%ad/",
-   "published_at": "2026-12-02T09:36:37+00:00",
-   "lang": "th",
-   "topics": [
-    "events",
-    "pattaya"
-   ],
-   "official": true
-  },
-  {
-   "source": "The Phuket News",
-   "title": "Phuket celebrates UNESCO recognition of ‘Chud Thai’",
-   "url": "https://www.thephuketnews.com/phuket-celebrates-unesco-recognition-of-chud-thai-102390.php",
-   "published_at": "2026-12-02T09:30:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Five family-friendly getaway resorts for New Year in Phuket 2027",
-   "url": "https://thethaiger.com/travel/family-friendly-new-year-resorts-phuket-2027",
-   "published_at": "2026-12-02T09:17:43+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "British man hits 10K followers to win wife’s approval for trip to concert in Thailand",
-   "url": "https://thethaiger.com/thai-life/entertainment/british-thai-rock-fan-wins-wifes-approval-for-concert-in-thailand",
-   "published_at": "2026-12-02T08:50:13+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Government House staff celebrate UNESCO recognition of Chud Thai",
-   "url": "https://www.khaosodenglish.com/life/arts/2026/12/02/government-house-staff-celebrate-unesco-recognition-of-chud-thai/",
-   "published_at": "2026-12-02T07:48:32+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "เมืองพัทยาเดินหน้าช่วยเหลือกลุ่มเปราะบาง วางแนวทางฟื้นฟูคนไร้ที่พึ่ง สร้างโอกาสมีอาชีพ พึ่งพาตนเองได้อย่างยั่งยืน",
-   "url": "https://pattaya.go.th/2026/12/02/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%8a%e0%b9%88%e0%b8%a7%e0%b8%a2/",
-   "published_at": "2026-12-02T07:17:02+00:00",
-   "lang": "th",
-   "topics": [
-    "pattaya"
-   ],
-   "official": true
-  },
-  {
-   "source": "Khaosod English",
-   "title": "More than 1,800 Chaiyaphum hospital staff wear chud Thai to celebrate UNESCO listing",
-   "url": "https://www.khaosodenglish.com/news/2026/12/02/more-than-1800-chaiyaphum-hospital-staff-wear-chud-thai-to-celebrate-unesco-listing/",
-   "published_at": "2026-12-02T06:33:15+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "South Korean officials extend inquiry to pursue cannabis smuggling organiser in Thailand",
-   "url": "https://thethaiger.com/news/world/9-cannabis-smuggling-suspects-including-thai-held-in-south-korea",
-   "published_at": "2026-12-02T06:13:40+00:00",
-   "lang": "en",
-   "topics": [
-    "cannabis"
-   ],
-   "official": false
-  },
-  {
-   "source": "TAT Newsroom",
-   "title": "Thailand celebrates UNESCO inscription of Chud Thai as intangible cultural heritage",
-   "url": "https://www.tatnews.org/2026/12/thailand-celebrates-unesco-inscription-of-chud-thai-as-intangible-cultural-heritage/",
-   "published_at": "2026-12-02T05:57:28+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": true
-  },
-  {
-   "source": "The Phuket News",
-   "title": "Patong Festival gets underway",
-   "url": "https://www.thephuketnews.com/patong-festival-gets-underway-102386.php",
-   "published_at": "2026-12-02T03:57:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Thai official films herself drinking beer at work, gets suspended",
-   "url": "https://thethaiger.com/news/national/thai-official-drinking-beer-at-work-suspended",
-   "published_at": "2026-12-02T03:19:33+00:00",
-   "lang": "en",
-   "topics": [
-    "alcohol"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Australia adds A$1,500 to some onshore visa fees from 28 Nov to curb immigration and deter overstays",
-   "url": "https://www.nationthailand.com/news/world/40074159",
-   "published_at": "2026-12-02T00:42:00+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules"
-   ],
-   "official": false
   }
  ],
  "sources": [
@@ -2301,14 +2293,14 @@
    "name": "The Pattaya News",
    "endpoint": "https://thepattayanews.com/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 54,
+   "count": 55,
    "error": null
   },
   {
    "name": "Pattaya City Hall",
    "endpoint": "https://pattaya.go.th/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 39,
+   "count": 36,
    "error": null
   },
   {
@@ -2322,14 +2314,14 @@
    "name": "The Thaiger",
    "endpoint": "https://thethaiger.com/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 111,
+   "count": 101,
    "error": null
   },
   {
    "name": "Khaosod English",
    "endpoint": "https://www.khaosodenglish.com/feed/",
    "ok": true,
-   "count": 5,
+   "count": 8,
    "error": null
   },
   {
@@ -2343,7 +2335,7 @@
    "name": "Nation Thailand",
    "endpoint": "https://api.nationthailand.com/sitemap/latest",
    "ok": true,
-   "count": 13,
+   "count": 23,
    "error": null
   }
  ],
