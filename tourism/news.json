@@ -1,7 +1,227 @@
 {
- "built_at": "2026-12-16T12:53:22+00:00",
+ "built_at": "2026-12-17T07:45:10+00:00",
  "window_days": 10,
  "items": [
+  {
+   "source": "The Thaiger",
+   "title": "Where to celebrate Christmas in Phuket",
+   "url": "https://thethaiger.com/guides/best-of/things-to-do/where-to-celebrate-christmas-in-phuket",
+   "published_at": "2026-12-17T07:34:03+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "phuket"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Where to celebrate Christmas in Bangkok 2026",
+   "url": "https://thethaiger.com/guides/best-of/things-to-do/where-to-celebrate-christmas-in-bangkok-2024",
+   "published_at": "2026-12-17T07:18:50+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Russian Streamer Seen Throwing Bottle at Woman in Pattaya Livestream Detained, Blacklisted and to be Deported",
+   "url": "https://thepattayanews.com/2026/12/17/russian-streamer-seen-throwing-bottle-at-woman-in-pattaya-livestream-detained-blacklisted-and-to-be-deported/",
+   "published_at": "2026-12-17T06:17:23+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "King collects Queen Mother’s royal relics after cremation ceremony",
+   "url": "https://www.khaosodenglish.com/featured/2026/12/17/king-collects-queen-mothers-royal-relics-after-cremation-ceremony/",
+   "published_at": "2026-12-17T05:41:55+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "President Herzog Pays Respects at Royal Cremation Ceremony at the Royal Thai Embassy",
+   "url": "https://www.nationthailand.com/news/general/40074740",
+   "published_at": "2026-12-17T04:36:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Super Turtle and Partners Provide 19,999 Snack Sets for the Public Attending the Sandalwood Flower Offering Ceremony for Her Majesty Queen Sirikit The Queen Mother",
+   "url": "https://www.nationthailand.com/pr-news/40074736",
+   "published_at": "2026-12-17T04:13:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Bangkok PM2.5 exceeds safety standard as Bang Khun Thian records highest reading",
+   "url": "https://www.khaosodenglish.com/news/2026/12/17/bangkok-pm2-5-exceeds-safety-standard-as-bang-khun-thian-records-highest-reading/",
+   "published_at": "2026-12-17T04:05:22+00:00",
+   "lang": "en",
+   "topics": [
+    "safety",
+    "weather",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Thailand video news | State Railway approves 957 million baht for Airport Rail Link takeover, Suvarnabhumi immigration challenges Japanese tourist’s six-hour waiting claim",
+   "url": "https://thethaiger.com/video-podcasts/thailand-video-news-17-12-2026",
+   "published_at": "2026-12-17T04:05:01+00:00",
+   "lang": "en",
+   "topics": [
+    "flights",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Five injured as cement truck crashes into Phuket restaurant",
+   "url": "https://www.khaosodenglish.com/news/2026/12/17/five-injured-as-cement-truck-crashes-into-phuket-restaurant/",
+   "published_at": "2026-12-17T04:02:35+00:00",
+   "lang": "en",
+   "topics": [
+    "safety",
+    "phuket"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream",
+   "url": "https://www.khaosodenglish.com/news/2026/12/17/russian-streamer-arrested-after-throwing-bottle-at-woman-during-pattaya-livestream/",
+   "published_at": "2026-12-17T03:57:50+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "PM2.5 pollution forecast to worsen in Bangkok, central and western Thailand",
+   "url": "https://www.khaosodenglish.com/news/2026/12/17/pm2-5-pollution-forecast-to-worsen-in-bangkok-central-and-western-thailand/",
+   "published_at": "2026-12-17T03:29:17+00:00",
+   "lang": "en",
+   "topics": [
+    "weather",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Bangkok morning traffic: Crashes cause heavy delays on Bang Na-Trat and Pattanakan roads",
+   "url": "https://www.khaosodenglish.com/news/transpo/2026/12/17/bangkok-morning-traffic-crashes-cause-heavy-delays-on-bang-na-trat-and-pattanakan-roads/",
+   "published_at": "2026-12-17T02:53:54+00:00",
+   "lang": "en",
+   "topics": [
+    "safety",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Rescue volunteers hunt for escaped capybaras in Pai",
+   "url": "https://www.khaosodenglish.com/life/2026/12/17/rescue-volunteers-hunt-for-escaped-capybaras-in-pai/",
+   "published_at": "2026-12-17T02:39:50+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "NBT to air Queen Sirikit’s Royal Relics ceremony live at 8am",
+   "url": "https://www.nationthailand.com/news/general/40074721",
+   "published_at": "2026-12-17T00:18:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Their Majesties lead Queen Sirikit’s cremation at 11.17pm",
+   "url": "https://www.nationthailand.com/news/general/40074720",
+   "published_at": "2026-12-16T23:37:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Civil Servants and Public Fill Wat Chai Mongkhon in Pattaya for Sandalwood Flower Offering in Queen Mother’s Royal Cremation Ceremony",
+   "url": "https://thepattayanews.com/2026/12/17/civil-servants-and-public-fill-wat-chai-mongkhon-in-pattaya-for-sandalwood-flower-offering-in-queen-mothers-royal-cremation-ceremony/",
+   "published_at": "2026-12-16T17:49:15+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Their Majesties lead Queen Sirikit’s royal cremation in Bangkok",
+   "url": "https://www.nationthailand.com/news/general/40074718",
+   "published_at": "2026-12-16T14:53:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Thailand Holds Royal Cremation Ceremony for Her Royal Majesty Queen Sirikit The Queen Mother",
+   "url": "https://thepattayanews.com/2026/12/16/thailand-holds-royal-cremation-ceremony-for-her-royal-majesty-queen-sirikit-the-queen-mother/",
+   "published_at": "2026-12-16T14:03:15+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Phuket News",
+   "title": "PHUKET XTRA: VIDEO: Thailand Approves B450 Tourist Fee, Italian Auditor Found Dead On Phuket Boat || Dec 16",
+   "url": "https://www.thephuketnews.com/phuket-xtra-video-thailand-approves-b450-tourist-fee-italian-auditor-found-dead-on-phuket-boat-dec-16-102512.php",
+   "published_at": "2026-12-16T11:39:00+00:00",
+   "lang": "en",
+   "topics": [
+    "entry_rules",
+    "phuket"
+   ],
+   "official": false
+  },
   {
    "source": "The Thaiger",
    "title": "Sweden holds royal ceremony on Queen Sirikit cremation day",
@@ -75,7 +295,7 @@
    "source": "The Phuket News",
    "title": "Cabinet approves B450 tourist fee for foreign visitors",
    "url": "https://www.thephuketnews.com/cabinet-approves-b450-tourist-fee-for-foreign-visitors-102510.php",
-   "published_at": "2026-12-16T06:39:00+00:00",
+   "published_at": "2026-12-16T06:44:00+00:00",
    "lang": "en",
    "topics": [
     "entry_rules"
@@ -154,6 +374,17 @@
    "official": false
   },
   {
+   "source": "The Phuket News",
+   "title": "Chinese tourist dies after drowning at Similan Islands",
+   "url": "https://www.thephuketnews.com/chinese-tourist-dies-after-drowning-at-similan-islands-102508.php",
+   "published_at": "2026-12-16T04:26:00+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
    "source": "Khaosod English",
    "title": "King and Queen lead procession carrying Queen Sirikit’s urn to royal crematorium",
    "url": "https://www.khaosodenglish.com/featured/2026/12/16/king-and-queen-lead-procession-carrying-queen-sirikits-urn-to-royal-crematorium/",
@@ -174,19 +405,8 @@
    "official": true
   },
   {
-   "source": "The Phuket News",
-   "title": "Chinese tourist dies after drowning at Similan Islands",
-   "url": "https://www.thephuketnews.com/chinese-tourist-dies-after-drowning-at-similan-islands-102508.php",
-   "published_at": "2026-12-16T04:07:00+00:00",
-   "lang": "en",
-   "topics": [
-    "safety"
-   ],
-   "official": false
-  },
-  {
    "source": "Nation Thailand",
-   "title": "King and Queen attend Queen Sirikit’s Royal Cremation Ceremony",
+   "title": "Their Majesties attend Queen Sirikit’s Royal Cremation Ceremony",
    "url": "https://www.nationthailand.com/news/general/40074698",
    "published_at": "2026-12-16T03:48:00+00:00",
    "lang": "en",
@@ -199,7 +419,7 @@
    "source": "The Phuket News",
    "title": "Phuket Airport boosts screening ahead of New Year rush",
    "url": "https://www.thephuketnews.com/phuket-airport-boosts-screening-ahead-of-new-year-rush-102507.php",
-   "published_at": "2026-12-16T03:27:00+00:00",
+   "published_at": "2026-12-16T03:43:00+00:00",
    "lang": "en",
    "topics": [
     "flights",
@@ -252,6 +472,18 @@
    "topics": [
     "events",
     "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Phuket News",
+   "title": "Woman arrested over B200mn Phuket fraud claims",
+   "url": "https://www.thephuketnews.com/woman-arrested-over-b200mn-phuket-fraud-claims-102503.php",
+   "published_at": "2026-12-16T02:30:00+00:00",
+   "lang": "en",
+   "topics": [
+    "safety",
+    "phuket"
    ],
    "official": false
   },
@@ -370,18 +602,6 @@
    "official": false
   },
   {
-   "source": "The Phuket News",
-   "title": "Woman arrested over B200mn Phuket fraud claims",
-   "url": "https://www.thephuketnews.com/woman-arrested-over-b200mn-phuket-fraud-claims-102503.php",
-   "published_at": "2026-12-15T10:59:00+00:00",
-   "lang": "en",
-   "topics": [
-    "safety",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
    "source": "Khaosod English",
    "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
    "url": "https://www.khaosodenglish.com/news/crimecourtscalamity/calamity/2026/12/15/people-displaced-by-deadly-earthquake-in-northwest-china-face-freezing-temperatures/",
@@ -466,17 +686,6 @@
    "lang": "en",
    "topics": [],
    "official": true
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Hunter killed by own booby trap while setting snares for wild animals",
-   "url": "https://www.khaosodenglish.com/news/2026/12/15/hunter-killed-by-own-booby-trap-while-setting-snares-for-wild-animals/",
-   "published_at": "2026-12-15T08:23:55+00:00",
-   "lang": "en",
-   "topics": [
-    "safety"
-   ],
-   "official": false
   },
   {
    "source": "Nation Thailand",
@@ -821,17 +1030,6 @@
    "official": false
   },
   {
-   "source": "Khaosod English",
-   "title": "4 Cambodians arrested over stolen motorcycles sent across the border",
-   "url": "https://www.khaosodenglish.com/news/international/2026/12/14/4-cambodians-arrested-over-stolen-motorcycles-sent-across-the-border/",
-   "published_at": "2026-12-14T09:47:32+00:00",
-   "lang": "en",
-   "topics": [
-    "safety"
-   ],
-   "official": false
-  },
-  {
    "source": "TAT Newsroom",
    "title": "TAT targets short-haul travel with Thailand Winter Blast Mega FAM Trip",
    "url": "https://www.tatnews.org/2026/12/tat-targets-short-haul-travel-with-thailand-winter-blast-mega-fam-trip/",
@@ -907,17 +1105,6 @@
    "lang": "en",
    "topics": [
     "flights"
-   ],
-   "official": false
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Fire breaks out at Chachoengsao chemical warehouse after March blaze",
-   "url": "https://www.khaosodenglish.com/news/2026/12/14/fire-breaks-out-at-chachoengsao-chemical-warehouse-after-march-blaze/",
-   "published_at": "2026-12-14T06:49:20+00:00",
-   "lang": "en",
-   "topics": [
-    "safety"
    ],
    "official": false
   },
@@ -1058,17 +1245,6 @@
    "topics": [
     "safety",
     "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Ferry hits Iconsiam pier, injuring 19 foreign visitors and five Thais",
-   "url": "https://www.khaosodenglish.com/news/2026/12/13/ferry-hits-iconsiam-pier-injuring-19-foreign-visitors-and-five-thais/",
-   "published_at": "2026-12-13T12:09:23+00:00",
-   "lang": "en",
-   "topics": [
-    "safety"
    ],
    "official": false
   },
@@ -1934,17 +2110,6 @@
    "official": false
   },
   {
-   "source": "The Pattaya News",
-   "title": "Pattaya Officials Address Homelessness Complaint in Central Pattaya Area, Plan Future Job and Support Project",
-   "url": "https://thepattayanews.com/2026/12/09/pattaya-officials-address-homelessness-complaint-in-central-pattaya-area-plan-future-job-and-support-project/",
-   "published_at": "2026-12-09T07:47:28+00:00",
-   "lang": "en",
-   "topics": [
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
    "source": "Pattaya City Hall",
    "title": "รองประธานสภาเมืองพัทยาร่วมพิธี 5 ศาสนา ทำบุญถวายพระราชกุศล น้อมรำลึกในพระมหากรุณาธิคุณ รัชกาลที่ 9 และพระบรมราชชนนีพันปีหลวง",
    "url": "https://pattaya.go.th/2026/12/09/%e0%b8%a3%e0%b8%ad%e0%b8%87%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%98%e0%b8%b2%e0%b8%99%e0%b8%aa%e0%b8%a0%e0%b8%b2%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2-37/",
@@ -1963,17 +2128,6 @@
    "lang": "en",
    "topics": [
     "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "AOT says duty-free contract change was lawful and protects 11,000 jobs",
-   "url": "https://thethaiger.com/hot-news/politics/aot-defends-duty-free-contract-change-censure-debate",
-   "published_at": "2026-12-09T04:50:55+00:00",
-   "lang": "en",
-   "topics": [
-    "flights"
    ],
    "official": false
   },
@@ -2012,29 +2166,6 @@
    "official": false
   },
   {
-   "source": "The Pattaya News",
-   "title": "Nong Nooch Pattaya Welcomes Fifth Elephant Calf of 2026, Names New Arrival “Som-O”",
-   "url": "https://thepattayanews.com/2026/12/08/nong-nooch-pattaya-welcomes-fifth-elephant-calf-of-2026-names-new-arrival-som-o/",
-   "published_at": "2026-12-08T16:05:31+00:00",
-   "lang": "en",
-   "topics": [
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Russian man found dead after rooftop bar visit in Pattaya",
-   "url": "https://thethaiger.com/news/pattaya/russian-man-dies-pattaya-hotel-fall",
-   "published_at": "2026-12-08T10:16:25+00:00",
-   "lang": "en",
-   "topics": [
-    "alcohol",
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
    "source": "Khaosod English",
    "title": "249 Chinese scam suspects handed over via Mae Sot airport for flights to China",
    "url": "https://www.khaosodenglish.com/news/2026/12/08/249-chinese-scam-suspects-handed-over-via-mae-sot-airport-for-flights-to-china/",
@@ -2047,29 +2178,6 @@
    "official": false
   },
   {
-   "source": "Nation Thailand",
-   "title": "AOT and Finance Ministry defend King Power duty-free changes",
-   "url": "https://www.nationthailand.com/news/politics/40074410",
-   "published_at": "2026-12-08T09:59:00+00:00",
-   "lang": "en",
-   "topics": [
-    "flights"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Four MRT lines offer free rides from 3am on Dec 16 for royal cremation",
-   "url": "https://www.nationthailand.com/thailand/bangkok/40074408",
-   "published_at": "2026-12-08T09:41:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "bangkok"
-   ],
-   "official": false
-  },
-  {
    "source": "Khaosod English",
    "title": "Used condoms found near Pattaya beach prompt calls for nighttime patrols",
    "url": "https://www.khaosodenglish.com/news/2026/12/08/used-condoms-found-near-pattaya-beach-prompt-calls-for-nighttime-patrols/",
@@ -2077,42 +2185,6 @@
    "lang": "en",
    "topics": [
     "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Ukraine showcases fashion to strengthen ties with Thailand",
-   "url": "https://www.nationthailand.com/news/40074405",
-   "published_at": "2026-12-08T08:38:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Chiang Mai immigration police arrest 18 foreigners linked to call centre scam operation",
-   "url": "https://thethaiger.com/news/chiang-mai/chiang-mai-call-centre-gang-raids-17-foreigners-held",
-   "published_at": "2026-12-08T08:30:48+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules",
-    "safety",
-    "chiangmai"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Transport Ministry defends AOT–King Power deal as MP links it to THB390 departure fee rise in Dec 8 debate",
-   "url": "https://www.nationthailand.com/news/politics/40074402",
-   "published_at": "2026-12-08T08:16:00+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules",
-    "flights"
    ],
    "official": false
   },
@@ -2137,17 +2209,6 @@
     "pattaya"
    ],
    "official": true
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "The Mall Lifestore opens “Happiness Headquarters”: A major happiness command centre for the 2027 New Year season",
-   "url": "https://www.nationthailand.com/pr-news/40074396",
-   "published_at": "2026-12-08T06:36:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
   },
   {
    "source": "Pattaya City Hall",
@@ -2225,64 +2286,6 @@
     "events"
    ],
    "official": false
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Lisa cheers on BTS at final Bangkok concert",
-   "url": "https://www.khaosodenglish.com/life/entertainment/2026/12/07/lisa-cheers-on-bts-at-final-bangkok-concert/",
-   "published_at": "2026-12-07T07:18:28+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "bangkok"
-   ],
-   "official": false
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Two Russians attacked after alleged spitting at Pattaya noodle shop",
-   "url": "https://www.khaosodenglish.com/news/crimecourtscalamity/2026/12/07/two-russians-attacked-after-alleged-spitting-at-pattaya-noodle-shop/",
-   "published_at": "2026-12-07T06:17:00+00:00",
-   "lang": "en",
-   "topics": [
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Phuket News",
-   "title": "Phuket tourism operators explore Vietnam links ahead of new direct flights",
-   "url": "https://www.thephuketnews.com/phuket-tourism-operators-explore-vietnam-links-ahead-of-new-direct-flights-102429.php",
-   "published_at": "2026-12-07T04:51:00+00:00",
-   "lang": "en",
-   "topics": [
-    "flights",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
-   "source": "TAT Newsroom",
-   "title": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors",
-   "url": "https://www.tatnews.org/2026/12/tat-welcomes-star-voyager-cruise-to-krabi-as-malaysia-charter-programme-targets-18000-visitors/",
-   "published_at": "2026-12-07T04:26:25+00:00",
-   "lang": "en",
-   "topics": [
-    "krabi"
-   ],
-   "official": true
-  },
-  {
-   "source": "The Pattaya News",
-   "title": "Pattaya Hosts Film Festival in Naklua as City Pursues UNESCO Creative City of Film Ambitions",
-   "url": "https://thepattayanews.com/2026/12/06/pattaya-hosts-film-festival-in-naklua-as-city-pursues-unesco-creative-city-of-film-ambitions/",
-   "published_at": "2026-12-06T13:42:52+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "pattaya"
-   ],
-   "official": false
   }
  ],
  "sources": [
@@ -2290,14 +2293,14 @@
    "name": "TAT Newsroom",
    "endpoint": "https://www.tatnews.org/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
    "name": "The Pattaya News",
    "endpoint": "https://thepattayanews.com/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 52,
+   "count": 49,
    "error": null
   },
   {
@@ -2318,7 +2321,7 @@
    "name": "The Thaiger",
    "endpoint": "https://thethaiger.com/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 114,
+   "count": 116,
    "error": null
   },
   {
@@ -2332,14 +2335,14 @@
    "name": "The Phuket News",
    "endpoint": "https://www.thephuketnews.com/rss-xml/news.xml",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": null
   },
   {
    "name": "Nation Thailand",
    "endpoint": "https://api.nationthailand.com/sitemap/latest",
    "ok": true,
-   "count": 36,
+   "count": 31,
    "error": null
   }
  ],

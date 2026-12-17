@@ -1,45 +1,24 @@
 {
- "built_at": "2026-12-16T12:52:16+00:00",
+ "built_at": "2026-12-17T07:44:36+00:00",
  "score_kind": "weather_calendar_model",
  "score_note_ru": "Модель условий из погоды, праздников, цены нефти и курсов валют, а не измерение спроса",
  "stale": false,
- "updated_at": "2026-12-16T12:52:16+00:00",
+ "updated_at": "2026-12-17T07:44:36+00:00",
  "regions": {
   "bangkok": [
    {
-    "iso": "2026-12-16",
-    "tmax": 33,
-    "mm": 0.6,
-    "pop": 53,
-    "score": 51,
-    "parts": {
-     "weather": 46.9,
-     "event": 0.0,
-     "holiday_th": 6.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
-    },
-    "event": {
-     "en": "Royal Cremation Ceremony of Queen Sirikit",
-     "ru": "Royal Cremation Ceremony of Queen Sirikit"
-    },
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-17",
     "tmax": 33,
-    "mm": 0.1,
-    "pop": 25,
-    "score": 45,
+    "mm": 2.6,
+    "pop": 27,
+    "score": 49,
     "parts": {
-     "weather": 47.5,
+     "weather": 47.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -47,17 +26,17 @@
    },
    {
     "iso": "2026-12-18",
-    "tmax": 34,
-    "mm": 1.5,
-    "pop": 23,
-    "score": 45,
+    "tmax": 33,
+    "mm": 4.5,
+    "pop": 20,
+    "score": 49,
     "parts": {
-     "weather": 47.3,
+     "weather": 46.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -65,17 +44,17 @@
    },
    {
     "iso": "2026-12-19",
-    "tmax": 33,
-    "mm": 5.8,
-    "pop": 20,
-    "score": 44,
+    "tmax": 32,
+    "mm": 1.7,
+    "pop": 37,
+    "score": 49,
     "parts": {
-     "weather": 46.5,
+     "weather": 47.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -84,16 +63,16 @@
    {
     "iso": "2026-12-20",
     "tmax": 32,
-    "mm": 6.3,
-    "pop": 45,
-    "score": 44,
+    "mm": 2.6,
+    "pop": 35,
+    "score": 49,
     "parts": {
-     "weather": 46.0,
+     "weather": 46.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -103,15 +82,15 @@
     "iso": "2026-12-21",
     "tmax": 29,
     "mm": 0.0,
-    "pop": 6,
-    "score": 46,
+    "pop": 2,
+    "score": 50,
     "parts": {
-     "weather": 47.9,
+     "weather": 48.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -122,14 +101,14 @@
     "tmax": 30,
     "mm": 0.0,
     "pop": 0,
-    "score": 46,
+    "score": 50,
     "parts": {
      "weather": 48.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -140,14 +119,32 @@
     "tmax": 31,
     "mm": 0.0,
     "pop": 0,
-    "score": 46,
+    "score": 50,
     "parts": {
      "weather": 48.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-24",
+    "tmax": 32,
+    "mm": 0.0,
+    "pop": 0,
+    "score": 52,
+    "parts": {
+     "weather": 48.0,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -156,39 +153,18 @@
   ],
   "pattaya": [
    {
-    "iso": "2026-12-16",
-    "tmax": 33,
-    "mm": 1.4,
-    "pop": 93,
-    "score": 30,
-    "parts": {
-     "weather": 26.4,
-     "event": 0.0,
-     "holiday_th": 6.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
-    },
-    "event": {
-     "en": "Royal Cremation Ceremony of Queen Sirikit",
-     "ru": "Royal Cremation Ceremony of Queen Sirikit"
-    },
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-17",
     "tmax": 33,
-    "mm": 0.3,
-    "pop": 53,
-    "score": 26,
+    "mm": 1.7,
+    "pop": 61,
+    "score": 30,
     "parts": {
-     "weather": 28.1,
+     "weather": 27.3,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -197,16 +173,16 @@
    {
     "iso": "2026-12-18",
     "tmax": 32,
-    "mm": 1.4,
-    "pop": 71,
-    "score": 25,
+    "mm": 3.1,
+    "pop": 57,
+    "score": 29,
     "parts": {
-     "weather": 27.1,
+     "weather": 27.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -215,16 +191,16 @@
    {
     "iso": "2026-12-19",
     "tmax": 31,
-    "mm": 0.6,
-    "pop": 61,
-    "score": 26,
+    "mm": 0.4,
+    "pop": 47,
+    "score": 31,
     "parts": {
-     "weather": 27.7,
+     "weather": 28.3,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -232,17 +208,17 @@
    },
    {
     "iso": "2026-12-20",
-    "tmax": 31,
-    "mm": 3.3,
-    "pop": 55,
-    "score": 25,
+    "tmax": 32,
+    "mm": 1.0,
+    "pop": 47,
+    "score": 30,
     "parts": {
-     "weather": 27.0,
+     "weather": 28.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -252,15 +228,15 @@
     "iso": "2026-12-21",
     "tmax": 30,
     "mm": 0.0,
-    "pop": 8,
-    "score": 28,
+    "pop": 6,
+    "score": 32,
     "parts": {
-     "weather": 29.7,
+     "weather": 29.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -270,15 +246,15 @@
     "iso": "2026-12-22",
     "tmax": 30,
     "mm": 0.0,
-    "pop": 0,
-    "score": 28,
+    "pop": 1,
+    "score": 32,
     "parts": {
      "weather": 30.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -286,17 +262,35 @@
    },
    {
     "iso": "2026-12-23",
-    "tmax": 32,
+    "tmax": 31,
     "mm": 0.0,
     "pop": 0,
-    "score": 28,
+    "score": 32,
     "parts": {
      "weather": 30.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-24",
+    "tmax": 32,
+    "mm": 0.0,
+    "pop": 0,
+    "score": 34,
+    "parts": {
+     "weather": 30.0,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -305,39 +299,18 @@
   ],
   "phuket": [
    {
-    "iso": "2026-12-16",
-    "tmax": 34,
-    "mm": 0.2,
-    "pop": 12,
-    "score": 45,
-    "parts": {
-     "weather": 41.4,
-     "event": 0.0,
-     "holiday_th": 6.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
-    },
-    "event": {
-     "en": "Royal Cremation Ceremony of Queen Sirikit",
-     "ru": "Royal Cremation Ceremony of Queen Sirikit"
-    },
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-17",
-    "tmax": 33,
-    "mm": 0.3,
-    "pop": 61,
-    "score": 37,
+    "tmax": 32,
+    "mm": 0.9,
+    "pop": 25,
+    "score": 43,
     "parts": {
-     "weather": 39.2,
+     "weather": 40.5,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -345,17 +318,17 @@
    },
    {
     "iso": "2026-12-18",
-    "tmax": 32,
-    "mm": 0.9,
-    "pop": 45,
-    "score": 37,
+    "tmax": 33,
+    "mm": 0.0,
+    "pop": 37,
+    "score": 43,
     "parts": {
-     "weather": 39.6,
+     "weather": 40.4,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -364,16 +337,16 @@
    {
     "iso": "2026-12-19",
     "tmax": 33,
-    "mm": 1.8,
-    "pop": 60,
-    "score": 36,
+    "mm": 1.2,
+    "pop": 59,
+    "score": 41,
     "parts": {
-     "weather": 38.5,
+     "weather": 38.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -381,17 +354,17 @@
    },
    {
     "iso": "2026-12-20",
-    "tmax": 34,
-    "mm": 0.0,
-    "pop": 67,
-    "score": 37,
+    "tmax": 33,
+    "mm": 2.7,
+    "pop": 75,
+    "score": 40,
     "parts": {
-     "weather": 39.0,
+     "weather": 37.4,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -400,16 +373,16 @@
    {
     "iso": "2026-12-21",
     "tmax": 33,
-    "mm": 5.1,
-    "pop": 88,
-    "score": 34,
+    "mm": 2.4,
+    "pop": 76,
+    "score": 40,
     "parts": {
-     "weather": 35.7,
+     "weather": 37.5,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -417,17 +390,17 @@
    },
    {
     "iso": "2026-12-22",
-    "tmax": 31,
-    "mm": 8.5,
+    "tmax": 32,
+    "mm": 5.4,
     "pop": 92,
-    "score": 32,
+    "score": 38,
     "parts": {
-     "weather": 33.9,
+     "weather": 35.4,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -435,17 +408,35 @@
    },
    {
     "iso": "2026-12-23",
-    "tmax": 32,
-    "mm": 1.6,
-    "pop": 63,
-    "score": 36,
+    "tmax": 31,
+    "mm": 0.0,
+    "pop": 40,
+    "score": 43,
     "parts": {
-     "weather": 38.5,
+     "weather": 40.2,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-24",
+    "tmax": 32,
+    "mm": 1.6,
+    "pop": 47,
+    "score": 43,
+    "parts": {
+     "weather": 39.2,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -454,39 +445,18 @@
   ],
   "krabi": [
    {
-    "iso": "2026-12-16",
-    "tmax": 33,
-    "mm": 0.1,
-    "pop": 18,
-    "score": 47,
-    "parts": {
-     "weather": 43.1,
-     "event": 0.0,
-     "holiday_th": 6.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
-    },
-    "event": {
-     "en": "Royal Cremation Ceremony of Queen Sirikit",
-     "ru": "Royal Cremation Ceremony of Queen Sirikit"
-    },
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-17",
     "tmax": 32,
-    "mm": 0.3,
-    "pop": 49,
-    "score": 39,
+    "mm": 0.6,
+    "pop": 21,
+    "score": 45,
     "parts": {
-     "weather": 41.5,
+     "weather": 42.7,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -495,16 +465,16 @@
    {
     "iso": "2026-12-18",
     "tmax": 32,
-    "mm": 1.1,
-    "pop": 62,
-    "score": 38,
+    "mm": 0.6,
+    "pop": 40,
+    "score": 44,
     "parts": {
-     "weather": 40.4,
+     "weather": 41.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -513,16 +483,16 @@
    {
     "iso": "2026-12-19",
     "tmax": 32,
-    "mm": 1.2,
-    "pop": 76,
-    "score": 38,
+    "mm": 1.7,
+    "pop": 61,
+    "score": 43,
     "parts": {
-     "weather": 39.7,
+     "weather": 40.2,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -531,16 +501,16 @@
    {
     "iso": "2026-12-20",
     "tmax": 32,
-    "mm": 0.6,
-    "pop": 76,
-    "score": 38,
+    "mm": 1.0,
+    "pop": 71,
+    "score": 42,
     "parts": {
      "weather": 40.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -548,17 +518,17 @@
    },
    {
     "iso": "2026-12-21",
-    "tmax": 32,
-    "mm": 1.8,
-    "pop": 91,
-    "score": 37,
+    "tmax": 31,
+    "mm": 3.9,
+    "pop": 86,
+    "score": 40,
     "parts": {
-     "weather": 38.7,
+     "weather": 37.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -567,16 +537,16 @@
    {
     "iso": "2026-12-22",
     "tmax": 31,
-    "mm": 7.8,
+    "mm": 3.6,
     "pop": 92,
-    "score": 33,
+    "score": 40,
     "parts": {
-     "weather": 35.5,
+     "weather": 37.7,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -584,17 +554,35 @@
    },
    {
     "iso": "2026-12-23",
-    "tmax": 32,
-    "mm": 2.4,
-    "pop": 67,
-    "score": 37,
+    "tmax": 31,
+    "mm": 0.6,
+    "pop": 61,
+    "score": 43,
     "parts": {
-     "weather": 39.5,
+     "weather": 40.7,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-24",
+    "tmax": 32,
+    "mm": 2.4,
+    "pop": 57,
+    "score": 44,
+    "parts": {
+     "weather": 40.0,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -603,39 +591,18 @@
   ],
   "samui": [
    {
-    "iso": "2026-12-16",
-    "tmax": 31,
-    "mm": 2.2,
-    "pop": 90,
-    "score": 44,
-    "parts": {
-     "weather": 39.6,
-     "event": 0.0,
-     "holiday_th": 6.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
-    },
-    "event": {
-     "en": "Royal Cremation Ceremony of Queen Sirikit",
-     "ru": "Royal Cremation Ceremony of Queen Sirikit"
-    },
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-17",
     "tmax": 30,
-    "mm": 2.7,
-    "pop": 93,
-    "score": 37,
+    "mm": 1.1,
+    "pop": 86,
+    "score": 43,
     "parts": {
-     "weather": 39.2,
+     "weather": 40.4,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -643,17 +610,17 @@
    },
    {
     "iso": "2026-12-18",
-    "tmax": 30,
-    "mm": 1.4,
-    "pop": 87,
-    "score": 38,
+    "tmax": 29,
+    "mm": 2.8,
+    "pop": 78,
+    "score": 42,
     "parts": {
-     "weather": 40.2,
+     "weather": 39.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -662,16 +629,16 @@
    {
     "iso": "2026-12-19",
     "tmax": 30,
-    "mm": 2.0,
-    "pop": 62,
-    "score": 39,
+    "mm": 1.5,
+    "pop": 73,
+    "score": 43,
     "parts": {
-     "weather": 41.1,
+     "weather": 40.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -680,16 +647,16 @@
    {
     "iso": "2026-12-20",
     "tmax": 31,
-    "mm": 0.3,
-    "pop": 59,
-    "score": 40,
+    "mm": 1.5,
+    "pop": 51,
+    "score": 44,
     "parts": {
-     "weather": 42.1,
+     "weather": 41.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -698,16 +665,16 @@
    {
     "iso": "2026-12-21",
     "tmax": 29,
-    "mm": 1.7,
-    "pop": 82,
-    "score": 38,
+    "mm": 0.7,
+    "pop": 76,
+    "score": 43,
     "parts": {
-     "weather": 40.3,
+     "weather": 41.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -716,16 +683,16 @@
    {
     "iso": "2026-12-22",
     "tmax": 30,
-    "mm": 8.5,
-    "pop": 73,
-    "score": 35,
+    "mm": 1.7,
+    "pop": 55,
+    "score": 44,
     "parts": {
-     "weather": 37.2,
+     "weather": 41.5,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -734,16 +701,34 @@
    {
     "iso": "2026-12-23",
     "tmax": 30,
-    "mm": 0.0,
-    "pop": 28,
-    "score": 42,
+    "mm": 0.6,
+    "pop": 31,
+    "score": 46,
     "parts": {
-     "weather": 43.7,
+     "weather": 43.2,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-24",
+    "tmax": 30,
+    "mm": 1.6,
+    "pop": 43,
+    "score": 46,
+    "parts": {
+     "weather": 42.2,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -752,39 +737,18 @@
   ],
   "chiangmai": [
    {
-    "iso": "2026-12-16",
-    "tmax": 30,
-    "mm": 0.0,
-    "pop": 4,
-    "score": 42,
-    "parts": {
-     "weather": 37.9,
-     "event": 0.0,
-     "holiday_th": 6.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
-    },
-    "event": {
-     "en": "Royal Cremation Ceremony of Queen Sirikit",
-     "ru": "Royal Cremation Ceremony of Queen Sirikit"
-    },
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-17",
     "tmax": 30,
     "mm": 0.0,
-    "pop": 1,
-    "score": 36,
+    "pop": 0,
+    "score": 40,
     "parts": {
      "weather": 38.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -795,14 +759,14 @@
     "tmax": 30,
     "mm": 0.0,
     "pop": 2,
-    "score": 36,
+    "score": 40,
     "parts": {
      "weather": 37.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -813,14 +777,14 @@
     "tmax": 29,
     "mm": 0.0,
     "pop": 0,
-    "score": 36,
+    "score": 40,
     "parts": {
      "weather": 38.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -828,17 +792,17 @@
    },
    {
     "iso": "2026-12-20",
-    "tmax": 29,
-    "mm": 1.5,
-    "pop": 32,
-    "score": 35,
+    "tmax": 28,
+    "mm": 0.5,
+    "pop": 50,
+    "score": 39,
     "parts": {
-     "weather": 36.6,
+     "weather": 36.4,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -847,16 +811,16 @@
    {
     "iso": "2026-12-21",
     "tmax": 26,
-    "mm": 5.4,
-    "pop": 86,
-    "score": 32,
+    "mm": 4.3,
+    "pop": 89,
+    "score": 37,
     "parts": {
-     "weather": 33.9,
+     "weather": 34.2,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -866,15 +830,15 @@
     "iso": "2026-12-22",
     "tmax": 26,
     "mm": 0.0,
-    "pop": 4,
-    "score": 36,
+    "pop": 1,
+    "score": 40,
     "parts": {
-     "weather": 37.9,
+     "weather": 38.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -882,17 +846,35 @@
    },
    {
     "iso": "2026-12-23",
-    "tmax": 27,
+    "tmax": 28,
     "mm": 0.0,
     "pop": 0,
-    "score": 36,
+    "score": 40,
     "parts": {
      "weather": 38.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
-     "fuel": -1.2,
-     "fx": -0.9
+     "fuel": 3.5,
+     "fx": -1.1
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2026-12-24",
+    "tmax": 28,
+    "mm": 0.0,
+    "pop": 0,
+    "score": 42,
+    "parts": {
+     "weather": 38.0,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": 3.5,
+     "fx": -1.1
     },
     "event": null,
     "missing": false,
@@ -902,97 +884,97 @@
  },
  "fx": {
   "USD": 1,
-  "AUD": 1.553391,
-  "CNY": 6.707307,
-  "EUR": 0.929738,
-  "GBP": 0.778859,
-  "INR": 92.078227,
-  "KRW": 1340.713379,
-  "MYR": 4.179743,
-  "RUB": 82.927092,
-  "THB": 33.964058
+  "AUD": 1.564214,
+  "CNY": 6.711881,
+  "EUR": 0.935267,
+  "GBP": 0.783388,
+  "INR": 92.213571,
+  "KRW": 1353.948196,
+  "MYR": 4.18076,
+  "RUB": 83.30844,
+  "THB": 33.993527
  },
- "fx_time": "2026-12-16T00:02:31+00:00",
+ "fx_time": "2026-12-17T00:02:32+00:00",
  "fx_source": "ExchangeRate-API (open.er-api.com)",
  "fx_source_url": "https://open.er-api.com/v6/latest/USD",
  "fx_note_ru": "Справочный курс (mid-market), не курс обменника",
  "markets": {
-  "brent": 101.36,
-  "brent_date": "2026-12-08",
+  "brent": 83.33,
+  "brent_date": "2026-12-15",
   "brent_source": "FRED DCOILBRENTEU (U.S. EIA, Europe Brent spot FOB)",
   "brent_source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-  "brent_delta": 0.0307,
-  "usdthb": 33.97,
-  "usdthb_date": "2026-12-15",
+  "brent_delta": -0.0874,
+  "usdthb": 33.99,
+  "usdthb_date": "2026-12-16",
   "usdthb_source": "ECB euro reference rates (cross via EUR)",
-  "usdthb_delta": 0.0013,
+  "usdthb_delta": 0.0012,
   "purchasing_power": {
    "CNY": {
     "name": "Китай",
     "share": 9.69,
-    "thb": 5.071214,
-    "delta": -0.0037,
-    "date": "2026-12-15",
+    "thb": 5.064237,
+    "delta": -0.0049,
+    "date": "2026-12-16",
     "source": "ECB"
    },
    "MYR": {
     "name": "Малайзия",
     "share": 10.92,
-    "thb": 8.126783,
-    "delta": -0.0099,
-    "date": "2026-12-15",
+    "thb": 8.129734,
+    "delta": -0.0091,
+    "date": "2026-12-16",
     "source": "ECB"
    },
    "RUB": {
     "name": "Россия",
     "share": 7.97,
-    "thb": 0.407544,
-    "delta": -0.0076,
-    "date": "2026-12-16",
+    "thb": 0.405777,
+    "delta": -0.0116,
+    "date": "2026-12-17",
     "source": "Bank of Russia"
    },
    "INR": {
     "name": "Индия",
     "share": 7.75,
-    "thb": 0.369258,
-    "delta": 0.0098,
-    "date": "2026-12-15",
+    "thb": 0.369076,
+    "delta": 0.0089,
+    "date": "2026-12-16",
     "source": "ECB"
    },
    "KRW": {
     "name": "Южная Корея",
     "share": 3.6,
-    "thb": 0.025321,
-    "delta": -0.0074,
-    "date": "2026-12-15",
+    "thb": 0.02515,
+    "delta": -0.0138,
+    "date": "2026-12-16",
     "source": "ECB"
    },
    "GBP": {
     "name": "Британия",
     "share": 3.79,
-    "thb": 43.568142,
-    "delta": -0.0169,
-    "date": "2026-12-15",
+    "thb": 43.372474,
+    "delta": -0.0206,
+    "date": "2026-12-16",
     "source": "ECB"
    },
    "EUR": {
     "name": "Еврозона",
     "share": 6.71,
-    "thb": 36.46,
-    "delta": -0.015,
-    "date": "2026-12-15",
+    "thb": 36.383,
+    "delta": -0.0164,
+    "date": "2026-12-16",
     "source": "ECB"
    },
    "AUD": {
     "name": "Австралия",
     "share": 2.53,
-    "thb": 21.88344,
-    "delta": -0.0271,
-    "date": "2026-12-15",
+    "thb": 21.756264,
+    "delta": -0.0315,
+    "date": "2026-12-16",
     "source": "ECB"
    }
   },
-  "pp_composite": -0.0073,
+  "pp_composite": -0.0092,
   "weights": {
    "kind": "arrivals_share_pct",
    "unit": "% of international arrivals",
@@ -1005,12 +987,42 @@
   }
  },
  "holidays": {
-  "2026-12-16": [
+  "2026-12-24": [
    {
     "country": "TH",
-    "name": "Royal Cremation Ceremony of Queen Sirikit",
-    "type": "public_holiday",
-    "ru": "Royal Cremation Ceremony of Queen Sirikit"
+    "name": "Christmas Eve",
+    "type": "observance",
+    "ru": "Сочельник"
+   },
+   {
+    "country": "IN",
+    "name": "Christmas Eve",
+    "type": "observance"
+   },
+   {
+    "country": "MY",
+    "name": "Christmas Eve",
+    "type": "observance"
+   },
+   {
+    "country": "KR",
+    "name": "Christmas Eve",
+    "type": "observance"
+   },
+   {
+    "country": "GB",
+    "name": "Christmas Eve",
+    "type": "observance"
+   },
+   {
+    "country": "DE",
+    "name": "Christmas Eve (half-day)",
+    "type": "public_holiday"
+   },
+   {
+    "country": "AU",
+    "name": "Christmas Eve",
+    "type": "observance"
    }
   ],
   "2026-12-23": [
@@ -1033,37 +1045,37 @@
    "name": "Open-Meteo forecast API (CC BY 4.0)",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "retrieved_at": "2026-12-16T12:52:16+00:00"
+   "retrieved_at": "2026-12-17T07:44:36+00:00"
   },
   "holidays": {
    "name": "Google Calendar public holiday feeds",
    "url": "https://calendar.google.com/",
    "ok": true,
-   "retrieved_at": "2026-12-16T12:52:16+00:00"
+   "retrieved_at": "2026-12-17T07:44:36+00:00"
   },
   "fx": {
    "name": "ExchangeRate-API (open.er-api.com)",
    "url": "https://open.er-api.com/v6/latest/USD",
    "ok": true,
-   "retrieved_at": "2026-12-16T12:52:16+00:00"
+   "retrieved_at": "2026-12-17T07:44:36+00:00"
   },
   "ecb": {
    "name": "ECB euro reference rates",
    "url": "https://data.ecb.europa.eu/data/datasets/EXR",
    "ok": true,
-   "retrieved_at": "2026-12-16T12:52:16+00:00"
+   "retrieved_at": "2026-12-17T07:44:36+00:00"
   },
   "cbr": {
    "name": "Bank of Russia",
    "url": "https://www.cbr.ru/currency_base/dynamics/",
    "ok": true,
-   "retrieved_at": "2026-12-16T12:52:16+00:00"
+   "retrieved_at": "2026-12-17T07:44:36+00:00"
   },
   "brent": {
    "name": "FRED DCOILBRENTEU (U.S. EIA, Europe Brent spot FOB)",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "ok": true,
-   "retrieved_at": "2026-12-16T12:52:16+00:00"
+   "retrieved_at": "2026-12-17T07:44:36+00:00"
   }
  },
  "errors": []
