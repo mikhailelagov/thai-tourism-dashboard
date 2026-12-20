@@ -1,28 +1,28 @@
 {
- "built_at": "2026-12-19T06:56:31+00:00",
+ "built_at": "2026-12-20T07:04:05+00:00",
  "window": {
-  "from": "12-19",
-  "to": "12-25",
+  "from": "12-20",
+  "to": "12-26",
   "days": 7,
-  "start_date": "2026-12-19",
-  "end_date": "2026-12-25"
+  "start_date": "2026-12-20",
+  "end_date": "2026-12-26"
  },
  "year_windows": {
   "2025": {
-   "from": "2025-12-19",
-   "to": "2025-12-25"
+   "from": "2025-12-20",
+   "to": "2025-12-26"
   },
   "2024": {
-   "from": "2024-12-19",
-   "to": "2024-12-25"
+   "from": "2024-12-20",
+   "to": "2024-12-26"
   },
   "2023": {
-   "from": "2023-12-19",
-   "to": "2023-12-25"
+   "from": "2023-12-20",
+   "to": "2023-12-26"
   },
   "2022": {
-   "from": "2022-12-19",
-   "to": "2022-12-25"
+   "from": "2022-12-20",
+   "to": "2022-12-26"
   }
  },
  "score_kind": "weather_only_model",
@@ -35,42 +35,42 @@
     "avg_score": 48,
     "mm_total": 0.8,
     "wet_days": 0,
-    "tmax_avg": 31.2,
+    "tmax_avg": 31.0,
     "days_with_data": 7
    },
    "pattaya": {
     "avg_score": 30,
     "mm_total": 0.2,
     "wet_days": 0,
-    "tmax_avg": 31.7,
+    "tmax_avg": 31.8,
     "days_with_data": 7
    },
    "phuket": {
-    "avg_score": 42,
-    "mm_total": 2.2,
+    "avg_score": 41,
+    "mm_total": 6.6,
     "wet_days": 0,
     "tmax_avg": 32.7,
     "days_with_data": 7
    },
    "krabi": {
-    "avg_score": 43,
-    "mm_total": 2.9,
-    "wet_days": 0,
-    "tmax_avg": 33.5,
+    "avg_score": 41,
+    "mm_total": 28.6,
+    "wet_days": 1,
+    "tmax_avg": 33.4,
     "days_with_data": 7
    },
    "samui": {
-    "avg_score": 44,
-    "mm_total": 6.1,
+    "avg_score": 43,
+    "mm_total": 10.1,
     "wet_days": 0,
-    "tmax_avg": 29.7,
+    "tmax_avg": 29.4,
     "days_with_data": 7
    },
    "chiangmai": {
     "avg_score": 38,
-    "mm_total": 0.5,
+    "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 28.1,
+    "tmax_avg": 28.2,
     "days_with_data": 7
    }
   },
@@ -79,42 +79,42 @@
     "avg_score": 48,
     "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 29.1,
+    "tmax_avg": 29.2,
     "days_with_data": 7
    },
    "pattaya": {
     "avg_score": 30,
     "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 29.8,
+    "tmax_avg": 29.9,
     "days_with_data": 7
    },
    "phuket": {
-    "avg_score": 42,
-    "mm_total": 2.1,
-    "wet_days": 0,
-    "tmax_avg": 30.3,
-    "days_with_data": 7
-   },
-   "krabi": {
-    "avg_score": 43,
-    "mm_total": 3.7,
+    "avg_score": 41,
+    "mm_total": 3.1,
     "wet_days": 0,
     "tmax_avg": 30.4,
     "days_with_data": 7
    },
+   "krabi": {
+    "avg_score": 42,
+    "mm_total": 7.8,
+    "wet_days": 0,
+    "tmax_avg": 30.3,
+    "days_with_data": 7
+   },
    "samui": {
     "avg_score": 44,
-    "mm_total": 2.9,
+    "mm_total": 4.8,
     "wet_days": 0,
     "tmax_avg": 28.7,
     "days_with_data": 7
    },
    "chiangmai": {
     "avg_score": 38,
-    "mm_total": 0.2,
+    "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 26.3,
+    "tmax_avg": 26.6,
     "days_with_data": 7
    }
   },
@@ -123,42 +123,42 @@
     "avg_score": 48,
     "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 29.2,
+    "tmax_avg": 28.6,
     "days_with_data": 7
    },
    "pattaya": {
     "avg_score": 30,
-    "mm_total": 0.9,
+    "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 29.8,
+    "tmax_avg": 29.5,
     "days_with_data": 7
    },
    "phuket": {
-    "avg_score": 39,
-    "mm_total": 15.2,
+    "avg_score": 40,
+    "mm_total": 12.8,
     "wet_days": 0,
-    "tmax_avg": 30.2,
+    "tmax_avg": 30.1,
     "days_with_data": 7
    },
    "krabi": {
-    "avg_score": 41,
-    "mm_total": 15.7,
+    "avg_score": 42,
+    "mm_total": 10.3,
     "wet_days": 0,
-    "tmax_avg": 31.0,
+    "tmax_avg": 30.7,
     "days_with_data": 7
    },
    "samui": {
-    "avg_score": 42,
-    "mm_total": 14.2,
+    "avg_score": 43,
+    "mm_total": 13.1,
     "wet_days": 0,
-    "tmax_avg": 28.6,
+    "tmax_avg": 28.5,
     "days_with_data": 7
    },
    "chiangmai": {
     "avg_score": 38,
     "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 26.5,
+    "tmax_avg": 26.0,
     "days_with_data": 7
    }
   },
@@ -167,42 +167,42 @@
     "avg_score": 48,
     "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 30.2,
+    "tmax_avg": 30.6,
     "days_with_data": 7
    },
    "pattaya": {
     "avg_score": 30,
     "mm_total": 0.0,
     "wet_days": 0,
-    "tmax_avg": 29.2,
+    "tmax_avg": 29.5,
     "days_with_data": 7
    },
    "phuket": {
-    "avg_score": 40,
-    "mm_total": 15.1,
+    "avg_score": 42,
+    "mm_total": 2.8,
     "wet_days": 0,
-    "tmax_avg": 29.0,
+    "tmax_avg": 29.2,
     "days_with_data": 7
    },
    "krabi": {
-    "avg_score": 43,
-    "mm_total": 4.7,
+    "avg_score": 44,
+    "mm_total": 1.2,
     "wet_days": 0,
-    "tmax_avg": 29.7,
+    "tmax_avg": 30.1,
     "days_with_data": 7
    },
    "samui": {
     "avg_score": 45,
     "mm_total": 1.3,
     "wet_days": 0,
-    "tmax_avg": 28.1,
+    "tmax_avg": 28.2,
     "days_with_data": 7
    },
    "chiangmai": {
     "avg_score": 38,
     "mm_total": 1.2,
     "wet_days": 0,
-    "tmax_avg": 27.1,
+    "tmax_avg": 27.6,
     "days_with_data": 7
    }
   }
