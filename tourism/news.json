@@ -1,7 +1,215 @@
 {
- "built_at": "2026-12-20T07:04:16+00:00",
+ "built_at": "2026-12-21T07:52:28+00:00",
  "window_days": 10,
  "items": [
+  {
+   "source": "The Thaiger",
+   "title": "Fujii Kaze sets May 1 Bangkok concert after December show cancelled",
+   "url": "https://thethaiger.com/news/bangkok/fujii-kaze-returns-to-bangkok-after-concert-cancellation",
+   "published_at": "2026-12-21T07:38:06+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "3 Indian men held at Bangkok airport for undeclared cash worth 5.9 million baht",
+   "url": "https://thethaiger.com/news/bangkok/3-indian-men-held-at-suvarnabhumi-airport-for-undeclared-cash",
+   "published_at": "2026-12-21T06:37:04+00:00",
+   "lang": "en",
+   "topics": [
+    "flights",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "South Korean wanted over 6 million baht defibrillator scam held at Suvarnabhumi Airport",
+   "url": "https://thethaiger.com/news/bangkok/south-korean-defibrillator-scam-suspect-held-at-bangkok-airport",
+   "published_at": "2026-12-21T04:58:06+00:00",
+   "lang": "en",
+   "topics": [
+    "flights",
+    "safety",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Thailand video news | Russia asks for more time on 33 Thais allegedly recruited to fight, Free expressway rides for the New Year getaway, Tomorrowland payment row: 40 million or 158 million baht?",
+   "url": "https://thethaiger.com/video-podcasts/thailand-video-news-21-12-2026",
+   "published_at": "2026-12-21T04:26:23+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Royal cremation rites for HRH Princess Bajrakitiyabha set for Feb 1–5",
+   "url": "https://www.nationthailand.com/news/general/40074867",
+   "published_at": "2026-12-21T04:00:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Vietnam’s new mega airport needs years to rival Bangkok, analysts say",
+   "url": "https://thethaiger.com/news/world/aviation/vietnam-long-thanh-airport-bangkok-hub-rival",
+   "published_at": "2026-12-21T03:12:58+00:00",
+   "lang": "en",
+   "topics": [
+    "flights",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Do we celebrate Christmas in Thailand?",
+   "url": "https://thethaiger.com/guides/best-of/lifestyle/do-we-celebrate-christmas-in-thailand",
+   "published_at": "2026-12-21T02:09:35+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "South Korean Man in Erratic State, 33, Goes on Rampage Destroying Property and Windows at Pattaya Resort, Detained by Police, Taken to Local Hospital",
+   "url": "https://thepattayanews.com/2026/12/21/south-korean-man-in-erratic-state-33-goes-on-rampage-destroying-property-and-windows-at-pattaya-resort-detained-by-police-taken-to-local-hospital/",
+   "published_at": "2026-12-20T21:24:09+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Festive Christmas destinations in Bangkok to celebrate in 2026",
+   "url": "https://thethaiger.com/travel/thailand-travel/christmas-destinations-in-bangkok",
+   "published_at": "2026-12-20T16:09:35+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Royal Varuna Yacht Club Hosts International Sporting Competition in Pattaya",
+   "url": "https://thepattayanews.com/2026/12/20/royal-varuna-yacht-club-hosts-international-sporting-competition-in-pattaya/",
+   "published_at": "2026-12-20T15:45:47+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Pattaya Joins Bangladesh Victory Day Celebration Marking 55 Years of Independence",
+   "url": "https://thepattayanews.com/2026/12/20/pattaya-joins-bangladesh-victory-day-celebration-marking-55-years-of-independence/",
+   "published_at": "2026-12-20T15:34:01+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Italian Tourist Questions 55,660 Baht Bill on Walking Street; Tourist Police Check CCTV and Confirm It Matches Three Bottles of Expensive Champagne and 1 kg Lamb Steak",
+   "url": "https://thepattayanews.com/2026/12/20/italian-tourist-questions-55660-baht-bill-on-walking-street-tourist-police-check-cctv-and-confirm-it-matches-three-bottles-of-expensive-champagne-and-1-kg-lamb-steak/",
+   "published_at": "2026-12-20T14:45:27+00:00",
+   "lang": "en",
+   "topics": [
+    "safety",
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Five arrested over shooting of Bana mayor in Pattani",
+   "url": "https://www.khaosodenglish.com/news/2026/12/20/five-arrested-over-shooting-of-bana-mayor-in-pattani/",
+   "published_at": "2026-12-20T12:17:07+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Three Russian Tourists Injured After Six-Wheel Gas Cylinder Truck Hits Passenger Van Near Pattaya",
+   "url": "https://thepattayanews.com/2026/12/20/three-russian-tourists-injured-after-six-wheel-gas-cylinder-truck-hits-passenger-van-near-pattaya/",
+   "published_at": "2026-12-20T12:00:07+00:00",
+   "lang": "en",
+   "topics": [
+    "safety",
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Nong Nooch World Pattaya Hosts Ukrainian and Philippine Diplomats for Tree-Planting Initiative",
+   "url": "https://thepattayanews.com/2026/12/20/nong-nooch-world-pattaya-hosts-ukrainian-and-philippine-diplomats-for-tree-planting-initiative/",
+   "published_at": "2026-12-20T11:07:59+00:00",
+   "lang": "en",
+   "topics": [
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Thailand offers free entry to museums, historic sites for New Year",
+   "url": "https://thethaiger.com/hot-news/tourism/thailand-free-museum-historic-site-entry-new-year-2027",
+   "published_at": "2026-12-20T09:48:13+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Pattaya News",
+   "title": "Norwegian Driver in White BMW Claims Car Malfunctioned, Crashes Into Multiple Vehicles on Thapphraya Road in Pattaya Including a Full Baht Bus, Injuring Eight People Including Russian and Canadian Tourists",
+   "url": "https://thepattayanews.com/2026/12/20/norwegian-driver-in-white-bmw-claims-car-malfunctioned-crashes-into-multiple-vehicles-on-thapphraya-road-in-pattaya-including-a-full-baht-bus-injuring-eight-people-including-russian-and-canadian-tou/",
+   "published_at": "2026-12-20T09:07:05+00:00",
+   "lang": "en",
+   "topics": [
+    "safety",
+    "pattaya"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Pregnant woman killed in crash involving van linked to mor lam singer Top Narakorn",
+   "url": "https://www.khaosodenglish.com/life/socialmedia/2026/12/20/pregnant-woman-killed-in-crash-involving-van-linked-to-mor-lam-singer-top-narakorn/",
+   "published_at": "2026-12-20T08:51:47+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
   {
    "source": "The Thaiger",
    "title": "Thailand offers free vehicle checks before New Year travel",
@@ -30,6 +238,29 @@
    "title": "Missing Pai capybara walks home after nearly four days",
    "url": "https://www.khaosodenglish.com/life/2026/12/20/missing-pai-capybara-walks-home-after-nearly-four-days/",
    "published_at": "2026-12-20T06:19:35+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Bangkok festive guide 2026: where to spend Christmas and New Year",
+   "url": "https://thethaiger.com/guides/best-of/things-to-do/bangkok-festive-guide-christmas-new-year",
+   "published_at": "2026-12-20T06:09:35+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Phuket News",
+   "title": "Road-rage pursuit ends in crash with truck",
+   "url": "https://www.thephuketnews.com/road-rage-pursuit-ends-in-crash-with-truck-102545.php",
+   "published_at": "2026-12-20T05:55:00+00:00",
    "lang": "en",
    "topics": [
     "safety"
@@ -825,17 +1056,6 @@
    "official": true
   },
   {
-   "source": "The Pattaya News",
-   "title": "Russian Streamer Seen Throwing Bottle at Woman in Pattaya Livestream Detained, Blacklisted and to be Deported",
-   "url": "https://thepattayanews.com/2026/12/17/russian-streamer-seen-throwing-bottle-at-woman-in-pattaya-livestream-detained-blacklisted-and-to-be-deported/",
-   "published_at": "2026-12-17T06:17:23+00:00",
-   "lang": "en",
-   "topics": [
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
    "source": "Pattaya City Hall",
    "title": "เมืองพัทยาไม่ทิ้งกัน! รองบอยลงพื้นที่มอบเงินเยียวยาผู้ประสบภัยไฟไหม้ห้องเช่า เติมกำลังใจพร้อมฟื้นฟูอาชีพ (ฉบับที่ 1,329/69 ประจำวันที่ 17 ธ.ค.69)",
    "url": "https://pattaya.go.th/2026/12/17/%f0%9f%ab%b6%f0%9f%8f%bb%f0%9f%a9%b5%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%84%e0%b8%a1%e0%b9%88%e0%b8%97%e0%b8%b4%e0%b9%89%e0%b8%87%e0%b8%81/",
@@ -1275,29 +1495,6 @@
   },
   {
    "source": "The Pattaya News",
-   "title": "Heavy Rain Floods Pattaya Roads During Rare December Dinner Time Storm, Submerging Motorcycles and Stalling Cars",
-   "url": "https://thepattayanews.com/2026/12/16/heavy-rain-floods-pattaya-roads-during-rare-december-dinner-time-storm-submerging-motorcycles-and-stalling-cars/",
-   "published_at": "2026-12-15T18:07:43+00:00",
-   "lang": "en",
-   "topics": [
-    "weather",
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Pattaya News",
-   "title": "Free Pop-up Comedy Improv Show This Saturday, December 19th, in Jomtien",
-   "url": "https://thepattayanews.com/2026/12/15/free-pop-up-comedy-improv-show-this-saturday-december-19th-in-jomtien/",
-   "published_at": "2026-12-15T15:45:02+00:00",
-   "lang": "en",
-   "topics": [
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Pattaya News",
    "title": "Pattaya Prepares 18th Naklua Walk and Eat Festival This Month with 187 Vendors and Enhanced Fire Safety Measures",
    "url": "https://thepattayanews.com/2026/12/15/pattaya-prepares-18th-naklua-walk-and-eat-festival-this-month-with-187-vendors-and-enhanced-fire-safety-measures/",
    "published_at": "2026-12-15T13:44:45+00:00",
@@ -1310,17 +1507,6 @@
    "official": false
   },
   {
-   "source": "The Pattaya News",
-   "title": "Lions District Governor Visits Pattaya-Sattahip Club as Eight Members Take on New Leadership Roles",
-   "url": "https://thepattayanews.com/2026/12/15/lions-district-governor-visits-pattaya-sattahip-club-as-eight-members-take-on-new-leadership-roles/",
-   "published_at": "2026-12-15T13:31:17+00:00",
-   "lang": "en",
-   "topics": [
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
    "source": "Nation Thailand",
    "title": "Thailand’s Airport Rail Link to change operators in February 2027",
    "url": "https://www.nationthailand.com/news/general/40074680",
@@ -1328,17 +1514,6 @@
    "lang": "en",
    "topics": [
     "flights"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Pattaya News",
-   "title": "Pattaya Mayor Inspects Traffic Control Center That Uses AI to Analyze CCTV for Incident Detection and Smart Signal Management",
-   "url": "https://thepattayanews.com/2026/12/15/pattaya-mayor-inspects-traffic-control-center-that-uses-ai-to-analyze-cctv-for-incident-detection-and-smart-signal-management/",
-   "published_at": "2026-12-15T12:16:27+00:00",
-   "lang": "en",
-   "topics": [
-    "pattaya"
    ],
    "official": false
   },
@@ -1771,17 +1946,6 @@
    "official": true
   },
   {
-   "source": "The Thaiger",
-   "title": "Candidate named for Thai Airways CEO position",
-   "url": "https://thethaiger.com/news/business/warangkana-to-become-first-female-ceo-for-thai-airways",
-   "published_at": "2026-12-14T07:55:35+00:00",
-   "lang": "en",
-   "topics": [
-    "flights"
-   ],
-   "official": false
-  },
-  {
    "source": "Pattaya City Hall",
    "title": "จากปัญหาสู่แผนพัฒนา! เมืองพัทยาวางยุทธศาสตร์สิ่งแวดล้อมระยะ 5 ปี",
    "url": "https://pattaya.go.th/2026/12/14/%e0%b8%88%e0%b8%b2%e0%b8%81%e0%b8%9b%e0%b8%b1%e0%b8%8d%e0%b8%ab%e0%b8%b2%e0%b8%aa%e0%b8%b9%e0%b9%88%e0%b9%81%e0%b8%9c%e0%b8%99%e0%b8%9e%e0%b8%b1%e0%b8%92%e0%b8%99%e0%b8%b2-%e0%b9%80%e0%b8%a1%e0%b8%b7/",
@@ -1816,17 +1980,6 @@
    "official": false
   },
   {
-   "source": "The Thaiger",
-   "title": "Why some retirees in Thailand slide into heavy drinking, and where to get help",
-   "url": "https://thethaiger.com/guides/best-of/health/retirees-in-thailand-heavy-drinking-help",
-   "published_at": "2026-12-14T06:03:27+00:00",
-   "lang": "en",
-   "topics": [
-    "alcohol"
-   ],
-   "official": false
-  },
-  {
    "source": "Nation Thailand",
    "title": "IndiGo cancels over 250 flights after Microsoft Azure outage",
    "url": "https://www.nationthailand.com/business/tech/40074613",
@@ -1850,31 +2003,6 @@
    "official": false
   },
   {
-   "source": "The Thaiger",
-   "title": "Mahan Air halts Tehran flights to Bangkok and Phuket, citing Thai permits",
-   "url": "https://thethaiger.com/news/national/mahan-air-halts-tehran-flights-to-bangkok-and-phuket-citing-thai-permits",
-   "published_at": "2026-12-14T04:06:27+00:00",
-   "lang": "en",
-   "topics": [
-    "flights",
-    "phuket",
-    "bangkok"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Bangkok road closures announced for December 15-19 during royal cremation ceremony",
-   "url": "https://thethaiger.com/news/bangkok/bangkok-road-closures-announced-for-december-15-19-during-royal-cremation-ceremony",
-   "published_at": "2026-12-14T03:11:41+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "bangkok"
-   ],
-   "official": false
-  },
-  {
    "source": "Pattaya City Hall",
    "title": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 14 ธันวาคม 2569 เมื่อเวลา 06.00 น.",
    "url": "https://pattaya.go.th/2026/12/14/%f0%9f%8c%a4%ef%b8%8f%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%b8%e0%b8%93%e0%b8%a0%e0%b8%b2%e0%b8%9e%e0%b8%ad%e0%b8%b2%e0%b8%81%e0%b8%b2%e0%b8%a8%e0%b9%83%e0%b8%99-7/",
@@ -1885,17 +2013,6 @@
     "pattaya"
    ],
    "official": true
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Swiss man held for visa overstay after disturbance at Mae Hong Son convenience store",
-   "url": "https://thethaiger.com/news/northern-thailand/swiss-man-mae-hong-son-one-day-overstay",
-   "published_at": "2026-12-14T02:48:31+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules"
-   ],
-   "official": false
   },
   {
    "source": "Nation Thailand",
@@ -1916,17 +2033,6 @@
    "lang": "en",
    "topics": [
     "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Agoda, Booking.com, Trip.com urged to check hotel licences",
-   "url": "https://thethaiger.com/news/national/thailand-hotel-booking-platforms-licence-checks",
-   "published_at": "2026-12-13T09:53:31+00:00",
-   "lang": "en",
-   "topics": [
-    "statistics"
    ],
    "official": false
   },
@@ -1953,18 +2059,6 @@
    "official": false
   },
   {
-   "source": "The Thaiger",
-   "title": "Phuket traffic delays force passengers to change flights",
-   "url": "https://thethaiger.com/news/phuket/phuket-traffic-delays-passengers-miss-flights",
-   "published_at": "2026-12-13T06:13:11+00:00",
-   "lang": "en",
-   "topics": [
-    "flights",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
    "source": "Khaosod English",
    "title": "Border closed for 500 years? Hun Sen says Cambodia won’t die",
    "url": "https://www.khaosodenglish.com/news/asean/2026/12/13/border-closed-for-500-years-hun-sen-says-cambodia-wont-die/",
@@ -1987,18 +2081,6 @@
    "official": false
   },
   {
-   "source": "The Thaiger",
-   "title": "Pattaya foreign nightlife touts accused of harassing tourists",
-   "url": "https://thethaiger.com/news/pattaya/pattaya-walking-street-foreign-touts-harassment",
-   "published_at": "2026-12-13T03:29:24+00:00",
-   "lang": "en",
-   "topics": [
-    "alcohol",
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
    "source": "Nation Thailand",
    "title": "Thai consumer council urges booking sites to verify hotel licences",
    "url": "https://www.nationthailand.com/news/tourism/40074577",
@@ -2006,18 +2088,6 @@
    "lang": "en",
    "topics": [
     "statistics"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Phuket tops Thailand’s dengue fever rates ahead of New Year",
-   "url": "https://thethaiger.com/news/national/phuket-highest-dengue-fever-rate-thailand",
-   "published_at": "2026-12-13T02:38:08+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "phuket"
    ],
    "official": false
   },
@@ -2057,17 +2127,6 @@
    "title": "Anutin rules out border reopening as Thailand and Cambodia pursue bilateral talks",
    "url": "https://www.khaosodenglish.com/politics/2026/12/12/anutin-rules-out-border-reopening-as-thailand-and-cambodia-pursue-bilateral-talks/",
    "published_at": "2026-12-12T04:38:44+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Anutin rules out border reopening as Thailand pursues Cambodia talks",
-   "url": "https://www.nationthailand.com/news/politics/40074551",
-   "published_at": "2026-12-12T04:27:00+00:00",
    "lang": "en",
    "topics": [
     "entry_rules"
@@ -2154,124 +2213,29 @@
     "pattaya"
    ],
    "official": true
-  },
-  {
-   "source": "TAT Newsroom",
-   "title": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket",
-   "url": "https://www.tatnews.org/2026/12/tat-welcomes-launch-of-sass-first-ever-direct-flights-to-krabi-and-phuket/",
-   "published_at": "2026-12-11T07:15:26+00:00",
-   "lang": "en",
-   "topics": [
-    "flights",
-    "phuket",
-    "krabi"
-   ],
-   "official": true
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "เคานต์ดาวน์พัทยา 29-31 ธ.ค. นี้ สนุกเต็มอิ่ม 3 วัน! เมืองพัทยาเตรียมพร้อมอำนวยความสะดวก จัดพื้นที่จอดรถรองรับนักท่องเที่ยว",
-   "url": "https://pattaya.go.th/2026/12/11/%f0%9f%8e%86-%e0%b9%80%e0%b8%84%e0%b8%b2%e0%b8%99%e0%b8%95%e0%b9%8c%e0%b8%94%e0%b8%b2%e0%b8%a7%e0%b8%99%e0%b9%8c%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2-29-31-%e0%b8%98-%e0%b8%84-%e0%b8%99/",
-   "published_at": "2026-12-11T07:03:13+00:00",
-   "lang": "th",
-   "topics": [
-    "events",
-    "pattaya"
-   ],
-   "official": true
-  },
-  {
-   "source": "The Phuket News",
-   "title": "Rawai bar raided over alleged unlicensed operation",
-   "url": "https://www.thephuketnews.com/rawai-bar-raided-over-alleged-unlicensed-operation-102472.php",
-   "published_at": "2026-12-11T06:25:00+00:00",
-   "lang": "en",
-   "topics": [
-    "alcohol",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "เมืองพัทยาเดินหน้าขับเคลื่อน “ธนาคารเวลา” เปิดเวทีรับฟังความคิดเห็น ออกแบบสิทธิประโยชน์ สร้างสังคมแห่งการแบ่งปัน ดูแลคนทุกช่วงวัย**",
-   "url": "https://pattaya.go.th/2026/12/11/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%82%e0%b8%b1%e0%b8%9a%e0%b9%80-5/",
-   "published_at": "2026-12-11T05:50:25+00:00",
-   "lang": "th",
-   "topics": [
-    "pattaya"
-   ],
-   "official": true
-  },
-  {
-   "source": "The Phuket News",
-   "title": "SAS launches direct Copenhagen-Phuket flights",
-   "url": "https://www.thephuketnews.com/sas-launches-direct-copenhagen-phuket-flights-102471.php",
-   "published_at": "2026-12-11T03:05:00+00:00",
-   "lang": "en",
-   "topics": [
-    "flights",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Phuket News",
-   "title": "Tomorrowland Thailand gears up for festival amid tight security",
-   "url": "https://www.thephuketnews.com/tomorrowland-thailand-gears-up-for-festival-amid-tight-security-102458.php",
-   "published_at": "2026-12-11T03:00:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Pattaya News",
-   "title": "Lions Club Pattaya-Sattahip Prepares for Second Charity Petanque Tournament in Sattahip",
-   "url": "https://thepattayanews.com/2026/12/11/lions-club-pattaya-sattahip-prepares-for-second-charity-petanque-tournament-in-sattahip/",
-   "published_at": "2026-12-11T01:34:02+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Pattaya News",
-   "title": "Tomorrowland Thailand 2026 Begins This Weekend at Wisdom Valley Near Pattaya, First Full Asian Edition of the Electronic Music Festival",
-   "url": "https://thepattayanews.com/2026/12/10/tomorrowland-thailand-2026-begins-this-weekend-at-wisdom-valley-near-pattaya-first-full-asian-edition-of-the-electronic-music-festival/",
-   "published_at": "2026-12-10T12:06:30+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "pattaya"
-   ],
-   "official": false
   }
  ],
  "sources": [
   {
    "name": "TAT Newsroom",
    "endpoint": "https://www.tatnews.org/wp-json/wp/v2/posts",
-   "ok": true,
-   "count": 5,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "network_error"
   },
   {
    "name": "The Pattaya News",
    "endpoint": "https://thepattayanews.com/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 64,
+   "count": 63,
    "error": null
   },
   {
    "name": "Pattaya City Hall",
    "endpoint": "https://pattaya.go.th/wp-json/wp/v2/posts",
-   "ok": true,
-   "count": 30,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "timeout"
   },
   {
    "name": "DTAM (Ministry of Public Health)",
@@ -2298,16 +2262,19 @@
    "name": "The Phuket News",
    "endpoint": "https://www.thephuketnews.com/rss-xml/news.xml",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
    "name": "Nation Thailand",
    "endpoint": "https://api.nationthailand.com/sitemap/latest",
    "ok": true,
-   "count": 21,
+   "count": 17,
    "error": null
   }
  ],
- "errors": []
+ "errors": [
+  "TAT Newsroom: network_error",
+  "Pattaya City Hall: timeout"
+ ]
 }
