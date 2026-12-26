@@ -1,7 +1,221 @@
 {
- "built_at": "2026-12-25T08:06:35+00:00",
+ "built_at": "2026-12-26T07:48:25+00:00",
  "window_days": 10,
  "items": [
+  {
+   "source": "Nation Thailand",
+   "title": "Thailand aims to cut airport waits and lift tourism revenue to THB2.82tn in 2027",
+   "url": "https://www.nationthailand.com/news/tourism/40075093",
+   "published_at": "2026-12-26T07:13:00+00:00",
+   "lang": "en",
+   "topics": [
+    "flights",
+    "statistics"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Thai police warn reckless driving over New Year could cost vehicles",
+   "url": "https://thethaiger.com/hot-news/transport/thai-police-reckless-driving-new-year-vehicle-seizure-truck-ban",
+   "published_at": "2026-12-26T06:00:20+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Where to celebrate New Year in Chiang Mai (2027)",
+   "url": "https://thethaiger.com/guides/best-of/lifestyle/where-to-celebrate-new-year-chiang-mai",
+   "published_at": "2026-12-26T05:00:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "chiangmai"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Thailand reviews THB450 tourist fee amid concerns over border tourism",
+   "url": "https://www.nationthailand.com/news/general/40075087",
+   "published_at": "2026-12-26T04:05:00+00:00",
+   "lang": "en",
+   "topics": [
+    "entry_rules"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Thaiger",
+   "title": "ICONSIAM deploys 240 AI cameras and 510 guards for Bangkok countdown",
+   "url": "https://thethaiger.com/news/bangkok/iconsiam-countdown-2027-security-river-patrols",
+   "published_at": "2026-12-26T03:00:16+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "24 New Year’s Eve countdown events across Thailand to ring in 2027",
+   "url": "https://www.nationthailand.com/news/general/40075081",
+   "published_at": "2026-12-26T01:54:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Transport Co readies 1,200 extra buses for New Year travel rush",
+   "url": "https://www.nationthailand.com/news/general/40075079",
+   "published_at": "2026-12-26T01:22:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Ekniti sees 2.5% GDP growth in 2026, targets over 3% in 2027",
+   "url": "https://www.nationthailand.com/business/economy/40075076",
+   "published_at": "2026-12-26T00:06:00+00:00",
+   "lang": "en",
+   "topics": [
+    "statistics"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Mahan Air cancels Phuket–Tehran flight, affecting nearly 300 passengers",
+   "url": "https://www.khaosodenglish.com/news/2026/12/25/mahan-air-cancels-phuket-tehran-flight-affecting-nearly-300-passengers/",
+   "published_at": "2026-12-25T11:55:00+00:00",
+   "lang": "en",
+   "topics": [
+    "flights",
+    "phuket"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Bangkok’s Siam Square hosts 11 days of free concerts for 2027",
+   "url": "https://www.nationthailand.com/thailand/bangkok/40075070",
+   "published_at": "2026-12-25T11:01:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events",
+    "bangkok"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Thai Airways appoints Varangkana as first female chief executive",
+   "url": "https://www.nationthailand.com/business/corporate/40075068",
+   "published_at": "2026-12-25T10:39:00+00:00",
+   "lang": "en",
+   "topics": [
+    "flights"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "From ground staff to Thai Airways’ first female CEO in 66 years",
+   "url": "https://www.nationthailand.com/business/corporate/40075067",
+   "published_at": "2026-12-25T10:35:00+00:00",
+   "lang": "en",
+   "topics": [
+    "flights"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Phuket News",
+   "title": "Passengers stranded at Phuket airport after Iran flight cancelled",
+   "url": "https://www.thephuketnews.com/passengers-stranded-at-phuket-airport-after-iran-flight-cancelled-102618.php",
+   "published_at": "2026-12-25T10:14:00+00:00",
+   "lang": "en",
+   "topics": [
+    "flights",
+    "phuket"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Police answer crash call only to find their own colleague dead",
+   "url": "https://www.khaosodenglish.com/news/2026/12/25/police-answer-crash-call-only-to-find-their-own-colleague-dead/",
+   "published_at": "2026-12-25T09:46:05+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "35-metre Buddha statue collapses during construction, 4 injured in Chaiyaphum",
+   "url": "https://www.khaosodenglish.com/news/2026/12/25/35-metre-buddha-statue-collapses-during-construction-4-injured-in-chaiyaphum/",
+   "published_at": "2026-12-25T09:41:27+00:00",
+   "lang": "en",
+   "topics": [
+    "safety"
+   ],
+   "official": false
+  },
+  {
+   "source": "Pattaya City Hall",
+   "title": "พระราชบัญญัติว่าด้วยการออกเสียงประชามติ พ.ศ. 2564",
+   "url": "https://pattaya.go.th/2026/12/25/%e0%b8%9e%e0%b8%a3%e0%b8%b0%e0%b8%a3%e0%b8%b2%e0%b8%8a%e0%b8%9a%e0%b8%b1%e0%b8%8d%e0%b8%8d%e0%b8%b1%e0%b8%95%e0%b8%b4%e0%b8%a7%e0%b9%88%e0%b8%b2%e0%b8%94%e0%b9%89%e0%b8%a7%e0%b8%a2%e0%b8%81%e0%b8%b2/",
+   "published_at": "2026-12-25T09:13:12+00:00",
+   "lang": "th",
+   "topics": [],
+   "official": true
+  },
+  {
+   "source": "The Thaiger",
+   "title": "Iranian passengers protest after Phuket-Tehran flight cancellation",
+   "url": "https://thethaiger.com/news/phuket/iranian-passengers-protest-after-phuket-tehran-flight-cancellation",
+   "published_at": "2026-12-25T09:02:23+00:00",
+   "lang": "en",
+   "topics": [
+    "flights",
+    "phuket"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Tomorrowland and EDC lift Thailand’s appeal as a festival destination",
+   "url": "https://www.nationthailand.com/life/entertainment/40075063",
+   "published_at": "2026-12-25T08:50:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Khaosod English",
+   "title": "Khao Kheow Open Zoo offers New Year camping and night wildlife viewing",
+   "url": "https://www.khaosodenglish.com/life/2026/12/25/khao-kheow-open-zoo-offers-new-year-camping-and-night-wildlife-viewing/",
+   "published_at": "2026-12-25T08:29:09+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
+  },
   {
    "source": "Pattaya City Hall",
    "title": "เมืองพัทยาชวนสัมผัสเสน่ห์ย่านเก่า อิ่มอร่อยกับของกินพื้นถิ่นและอาหารทะเลสดๆ ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 เริ่ม..เสาร์ที่ 26 ธ.ค.นี้ 16.00 น.เป็นต้นไป!!",
@@ -12,6 +226,29 @@
     "pattaya"
    ],
    "official": true
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Thai Festival attracts over 3.2 million visitors worldwide in 2026",
+   "url": "https://www.nationthailand.com/business/economy/40075062",
+   "published_at": "2026-12-25T07:59:00+00:00",
+   "lang": "en",
+   "topics": [
+    "statistics",
+    "events"
+   ],
+   "official": false
+  },
+  {
+   "source": "Nation Thailand",
+   "title": "Pinehurst Unveils a Golf & Lifestyle Experience, Welcoming the New Year with Balloon Fest 2026, Live Music and Family Fun",
+   "url": "https://www.nationthailand.com/pr-news/pr-news/40075060",
+   "published_at": "2026-12-25T07:45:00+00:00",
+   "lang": "en",
+   "topics": [
+    "events"
+   ],
+   "official": false
   },
   {
    "source": "The Thaiger",
@@ -82,6 +319,18 @@
     "cannabis",
     "safety",
     "samui"
+   ],
+   "official": false
+  },
+  {
+   "source": "The Phuket News",
+   "title": "Phuket officials revoke jet-ski routes, leave 145 registrations in limbo",
+   "url": "https://www.thephuketnews.com/phuket-officials-revoke-jet-ski-routes-leave-145-registrations-in-limbo-102607.php",
+   "published_at": "2026-12-25T04:30:00+00:00",
+   "lang": "en",
+   "topics": [
+    "safety",
+    "phuket"
    ],
    "official": false
   },
@@ -1495,28 +1744,6 @@
    "official": false
   },
   {
-   "source": "The Thaiger",
-   "title": "Thailand offers free entry to museums, historic sites for New Year",
-   "url": "https://thethaiger.com/hot-news/tourism/thailand-free-museum-historic-site-entry-new-year-2027",
-   "published_at": "2026-12-20T09:48:13+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Thailand offers free vehicle checks before New Year travel",
-   "url": "https://thethaiger.com/hot-news/transport/thailand-free-vehicle-checks-new-year-december-31",
-   "published_at": "2026-12-20T07:00:14+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
    "source": "Nation Thailand",
    "title": "DOPA Raids Unlicensed Nakhon Pathom Pub, Finds 143 Underage Patrons Inside",
    "url": "https://www.nationthailand.com/news/general/40074849",
@@ -1529,18 +1756,6 @@
    "official": false
   },
   {
-   "source": "The Thaiger",
-   "title": "Bangkok festive guide 2026: where to spend Christmas and New Year",
-   "url": "https://thethaiger.com/guides/best-of/things-to-do/bangkok-festive-guide-christmas-new-year",
-   "published_at": "2026-12-20T06:09:35+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "bangkok"
-   ],
-   "official": false
-  },
-  {
    "source": "Khaosod English",
    "title": "Nakhon Pathom pub raid finds 143 young people inside",
    "url": "https://www.khaosodenglish.com/news/2026/12/20/nakhon-pathom-pub-raid-finds-143-young-people-inside/",
@@ -1549,17 +1764,6 @@
    "topics": [
     "alcohol",
     "safety"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Thaiger",
-   "title": "Illegal Nakhon Pathom nightclub busted with 143 underage clubgoers",
-   "url": "https://thethaiger.com/news/national/nakhon-pathom-nightclub-raid-143-underage-clubgoers",
-   "published_at": "2026-12-20T04:02:14+00:00",
-   "lang": "en",
-   "topics": [
-    "alcohol"
    ],
    "official": false
   },
@@ -1622,41 +1826,6 @@
    "topics": [
     "events",
     "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Global Travellers Eye Asia in 2027 as Tokyo, Seoul and Bangkok Top Flight Bookings",
-   "url": "https://www.nationthailand.com/news/tourism/40074821",
-   "published_at": "2026-12-19T06:34:00+00:00",
-   "lang": "en",
-   "topics": [
-    "flights",
-    "statistics",
-    "bangkok"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Princess Sirivannavari Leads 93-Horse Procession in Final Tribute to Queen Mother",
-   "url": "https://www.nationthailand.com/life/art-culture/40074812",
-   "published_at": "2026-12-19T02:16:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Two processions mark Queen Sirikit’s final rites on Dec 19",
-   "url": "https://www.nationthailand.com/news/general/40074808",
-   "published_at": "2026-12-19T00:18:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
    ],
    "official": false
   },
@@ -1757,31 +1926,6 @@
    "official": true
   },
   {
-   "source": "Nation Thailand",
-   "title": "From Interstellar to Kung Fu Panda: Ballet Soundtrack Show Returns to Bangkok with a New Year Programme of Iconic Film Scores",
-   "url": "https://www.nationthailand.com/pr-news/40074794",
-   "published_at": "2026-12-18T09:28:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "bangkok"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Airports of Thailand expects 4.45 million passengers for New Year 2027",
-   "url": "https://www.nationthailand.com/news/general/40074792",
-   "published_at": "2026-12-18T09:19:00+00:00",
-   "lang": "en",
-   "topics": [
-    "flights",
-    "statistics",
-    "events"
-   ],
-   "official": false
-  },
-  {
    "source": "Pattaya City Hall",
    "title": "เมืองพัทยารับฟังเสียงสภา วางทิศทางสิ่งแวดล้อมปี 2570–2574 ชูจัดการขยะเป็นวาระสำคัญ",
    "url": "https://pattaya.go.th/2026/12/18/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b8%a2%e0%b8%87%e0%b8%aa/",
@@ -1873,28 +2017,6 @@
    "official": false
   },
   {
-   "source": "Nation Thailand",
-   "title": "Thailand defends THB450 tourist fee amid fears for Hat Yai’s economy",
-   "url": "https://www.nationthailand.com/news/politics/40074752",
-   "published_at": "2026-12-17T08:53:00+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Thailand hosts Royal Cremation Ceremony for Queen Sirikit the Queen Mother | The Next Move EP.43",
-   "url": "https://www.nationthailand.com/vdo/the-next-move/40074747",
-   "published_at": "2026-12-17T07:49:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
    "source": "Pattaya City Hall",
    "title": "เมืองพัทยาหารือแนวทางต่อยอดเทศกาลพลุนานาชาติ พิจารณาโชว์โดรนเติมสีสันการท่องเที่ยว",
    "url": "https://pattaya.go.th/2026/12/17/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%b7%e0%b8%ad%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%95/",
@@ -1934,28 +2056,6 @@
    "title": "King collects Queen Mother’s royal relics after cremation ceremony",
    "url": "https://www.khaosodenglish.com/featured/2026/12/17/king-collects-queen-mothers-royal-relics-after-cremation-ceremony/",
    "published_at": "2026-12-17T05:41:55+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "President Herzog Pays Respects at Royal Cremation Ceremony at the Royal Thai Embassy",
-   "url": "https://www.nationthailand.com/news/general/40074740",
-   "published_at": "2026-12-17T04:36:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Super Turtle and Partners Provide 19,999 Snack Sets for the Public Attending the Sandalwood Flower Offering Ceremony for Her Majesty Queen Sirikit The Queen Mother",
-   "url": "https://www.nationthailand.com/pr-news/40074736",
-   "published_at": "2026-12-17T04:13:00+00:00",
    "lang": "en",
    "topics": [
     "events"
@@ -2007,28 +2107,6 @@
     "pattaya"
    ],
    "official": true
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "NBT to air Queen Sirikit’s Royal Relics ceremony live at 8am",
-   "url": "https://www.nationthailand.com/news/general/40074721",
-   "published_at": "2026-12-17T00:18:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Nation Thailand",
-   "title": "Their Majesties lead Queen Sirikit’s cremation at 11.17pm",
-   "url": "https://www.nationthailand.com/news/general/40074720",
-   "published_at": "2026-12-16T23:37:00+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
   },
   {
    "source": "The Pattaya News",
@@ -2088,171 +2166,28 @@
     "bangkok"
    ],
    "official": false
-  },
-  {
-   "source": "The Phuket News",
-   "title": "Cabinet approves B450 tourist fee for foreign visitors",
-   "url": "https://www.thephuketnews.com/cabinet-approves-b450-tourist-fee-for-foreign-visitors-102510.php",
-   "published_at": "2026-12-16T06:44:00+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules"
-   ],
-   "official": false
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "พสกนิกรบางละมุง น้อมสำนึกในพระมหากรุณาธิคุณ พร้อมใจร่วมพิธีถวายดอกไม้จันทน์ “พระบรมศพพระพันปีหลวง”",
-   "url": "https://pattaya.go.th/2026/12/16/%e0%b8%9e%e0%b8%aa%e0%b8%81%e0%b8%99%e0%b8%b4%e0%b8%81%e0%b8%a3%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%a5%e0%b8%b0%e0%b8%a1%e0%b8%b8%e0%b8%87-%e0%b8%99%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%aa%e0%b8%b3%e0%b8%99/",
-   "published_at": "2026-12-16T05:05:38+00:00",
-   "lang": "th",
-   "topics": [
-    "events",
-    "pattaya"
-   ],
-   "official": true
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Why royal Brahmin priests let their hair down during royal funeral processions",
-   "url": "https://www.khaosodenglish.com/life/2026/12/16/why-royal-brahmin-priests-let-their-hair-down-during-royal-funeral-processions/",
-   "published_at": "2026-12-16T04:45:52+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Khaosod English",
-   "title": "King and Queen lead procession carrying Queen Sirikit’s urn to royal crematorium",
-   "url": "https://www.khaosodenglish.com/featured/2026/12/16/king-and-queen-lead-procession-carrying-queen-sirikits-urn-to-royal-crematorium/",
-   "published_at": "2026-12-16T04:25:04+00:00",
-   "lang": "en",
-   "topics": [
-    "events"
-   ],
-   "official": false
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "สถิตในดวงใจตราบนิจนิรันดร์น้อมสำนึกในพระมหากรุณาธิคุณเป็นล้นพ้นอันหาที่สุดมิได้",
-   "url": "https://pattaya.go.th/2026/12/16/%f0%9f%a4%8d%e0%b8%aa%e0%b8%96%e0%b8%b4%e0%b8%95%e0%b9%83%e0%b8%99%e0%b8%94%e0%b8%a7%e0%b8%87%e0%b9%83%e0%b8%88%e0%b8%95%e0%b8%a3%e0%b8%b2%e0%b8%9a%e0%b8%99%e0%b8%b4%e0%b8%88%e0%b8%99%e0%b8%b4/",
-   "published_at": "2026-12-16T04:18:55+00:00",
-   "lang": "th",
-   "topics": [],
-   "official": true
-  },
-  {
-   "source": "The Phuket News",
-   "title": "Phuket Airport boosts screening ahead of New Year rush",
-   "url": "https://www.thephuketnews.com/phuket-airport-boosts-screening-ahead-of-new-year-rush-102507.php",
-   "published_at": "2026-12-16T03:43:00+00:00",
-   "lang": "en",
-   "topics": [
-    "flights",
-    "events",
-    "phuket"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Pattaya News",
-   "title": "Pattaya Prepares 18th Naklua Walk and Eat Festival This Month with 187 Vendors and Enhanced Fire Safety Measures",
-   "url": "https://thepattayanews.com/2026/12/15/pattaya-prepares-18th-naklua-walk-and-eat-festival-this-month-with-187-vendors-and-enhanced-fire-safety-measures/",
-   "published_at": "2026-12-15T13:44:45+00:00",
-   "lang": "en",
-   "topics": [
-    "events",
-    "safety",
-    "pattaya"
-   ],
-   "official": false
-  },
-  {
-   "source": "Khaosod English",
-   "title": "Immigration police investigate viral video of streamer throwing bottle at woman",
-   "url": "https://www.khaosodenglish.com/news/crimecourtscalamity/2026/12/15/immigration-police-investigate-viral-video-of-streamer-throwing-bottle-at-woman/",
-   "published_at": "2026-12-15T12:04:46+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules"
-   ],
-   "official": false
-  },
-  {
-   "source": "The Pattaya News",
-   "title": "Thai Cabinet Approves 450 Baht Entry Fee for Foreign Tourists",
-   "url": "https://thepattayanews.com/2026/12/15/thai-cabinet-approves-450-baht-entry-fee-for-foreign-tourists/",
-   "published_at": "2026-12-15T10:35:22+00:00",
-   "lang": "en",
-   "topics": [
-    "entry_rules"
-   ],
-   "official": false
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "เมืองพัทยา รับฟังแนวทางใช้ AI ช่วยรับเรื่องร้องเรียน 24 ชั่วโมง เสริมระบบความปลอดภัยไซเบอร์",
-   "url": "https://pattaya.go.th/2026/12/15/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2-%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87/",
-   "published_at": "2026-12-15T09:38:46+00:00",
-   "lang": "th",
-   "topics": [
-    "safety",
-    "pattaya"
-   ],
-   "official": true
-  },
-  {
-   "source": "TAT Newsroom",
-   "title": "Tomorrowland Thailand 2026 generates over 5 billion Baht in economic impact",
-   "url": "https://www.tatnews.org/2026/12/tomorrowland-thailand-2026-generates-over-5-billion-baht-in-economic-impact/",
-   "published_at": "2026-12-15T09:35:00+00:00",
-   "lang": "en",
-   "topics": [],
-   "official": true
-  },
-  {
-   "source": "Pattaya City Hall",
-   "title": "เมืองพัทยาติวเข้มผู้ค้า “เดินกินถิ่นนาเกลือ” ปีที่ 18 ยกระดับสุขอนามัย ซ้อมดับเพลิงเข้ม สร้างความมั่นใจนักท่องเที่ยว (ฉบับที่ 1,320/69 ประจำวันที่ 15 ธ.ค.69)",
-   "url": "https://pattaya.go.th/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bb%f0%9f%8d%b3%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%95%e0%b8%b4%e0%b8%a7%e0%b9%80%e0%b8%82%e0%b9%89%e0%b8%a1/",
-   "published_at": "2026-12-15T09:31:19+00:00",
-   "lang": "th",
-   "topics": [
-    "pattaya"
-   ],
-   "official": true
-  },
-  {
-   "source": "TAT Newsroom",
-   "title": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy",
-   "url": "https://www.tatnews.org/2026/12/vijit-chao-phraya-2026-delivers-5-44-billion-baht-boost-to-the-thai-economy/",
-   "published_at": "2026-12-15T08:32:00+00:00",
-   "lang": "en",
-   "topics": [],
-   "official": true
   }
  ],
  "sources": [
   {
    "name": "TAT Newsroom",
    "endpoint": "https://www.tatnews.org/wp-json/wp/v2/posts",
-   "ok": false,
-   "count": 0,
-   "error": "network_error"
+   "ok": true,
+   "count": 6,
+   "error": null
   },
   {
    "name": "The Pattaya News",
    "endpoint": "https://thepattayanews.com/wp-json/wp/v2/posts",
-   "ok": true,
-   "count": 84,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "bot_challenge"
   },
   {
    "name": "Pattaya City Hall",
    "endpoint": "https://pattaya.go.th/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 33,
+   "count": 30,
    "error": null
   },
   {
@@ -2266,33 +2201,32 @@
    "name": "The Thaiger",
    "endpoint": "https://thethaiger.com/wp-json/wp/v2/posts",
    "ok": true,
-   "count": 137,
+   "count": 132,
    "error": null
   },
   {
    "name": "Khaosod English",
    "endpoint": "https://www.khaosodenglish.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "http_403"
+   "ok": true,
+   "count": 4,
+   "error": null
   },
   {
    "name": "The Phuket News",
    "endpoint": "https://www.thephuketnews.com/rss-xml/news.xml",
    "ok": true,
-   "count": 5,
+   "count": 2,
    "error": null
   },
   {
    "name": "Nation Thailand",
    "endpoint": "https://api.nationthailand.com/sitemap/latest",
    "ok": true,
-   "count": 37,
+   "count": 40,
    "error": null
   }
  ],
  "errors": [
-  "TAT Newsroom: network_error",
-  "Khaosod English: http_403"
+  "The Pattaya News: bot_challenge"
  ]
 }
