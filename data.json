@@ -1,32 +1,14 @@
 {
- "built_at": "2026-12-29T08:48:50+00:00",
+ "built_at": "2026-12-30T08:36:53+00:00",
  "score_kind": "weather_calendar_model",
  "score_note_ru": "Модель условий из погоды, праздников, цены нефти и курсов валют, а не измерение спроса",
  "stale": false,
- "updated_at": "2026-12-29T08:48:50+00:00",
+ "updated_at": "2026-12-30T08:36:53+00:00",
  "regions": {
   "bangkok": [
    {
-    "iso": "2026-12-29",
-    "tmax": 29,
-    "mm": 0.0,
-    "pop": 0,
-    "score": 46,
-    "parts": {
-     "weather": 48.0,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.9,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-30",
-    "tmax": 30,
+    "tmax": 31,
     "mm": 0.0,
     "pop": 0,
     "score": 46,
@@ -36,7 +18,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -44,7 +26,7 @@
    },
    {
     "iso": "2026-12-31",
-    "tmax": 31,
+    "tmax": 32,
     "mm": 0.0,
     "pop": 0,
     "score": 55,
@@ -54,7 +36,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 3.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Eve",
@@ -75,7 +57,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 4.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Day",
@@ -86,17 +68,17 @@
    },
    {
     "iso": "2027-01-02",
-    "tmax": 31,
+    "tmax": 32,
     "mm": 0.0,
     "pop": 0,
-    "score": 48,
+    "score": 47,
     "parts": {
      "weather": 48.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -106,15 +88,15 @@
     "iso": "2027-01-03",
     "tmax": 31,
     "mm": 0.0,
-    "pop": 4,
+    "pop": 0,
     "score": 47,
     "parts": {
-     "weather": 47.9,
+     "weather": 48.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -125,14 +107,14 @@
     "tmax": 31,
     "mm": 0.0,
     "pop": 0,
-    "score": 48,
+    "score": 47,
     "parts": {
      "weather": 48.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -142,15 +124,33 @@
     "iso": "2027-01-05",
     "tmax": 32,
     "mm": 0.0,
-    "pop": 0,
-    "score": 48,
+    "pop": 2,
+    "score": 47,
     "parts": {
      "weather": 48.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2027-01-06",
+    "tmax": 31,
+    "mm": 0.0,
+    "pop": 0,
+    "score": 47,
+    "parts": {
+     "weather": 48.0,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": -1.9,
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -159,7 +159,7 @@
   ],
   "pattaya": [
    {
-    "iso": "2026-12-29",
+    "iso": "2026-12-30",
     "tmax": 30,
     "mm": 0.0,
     "pop": 0,
@@ -170,25 +170,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -1.9,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
-    "iso": "2026-12-30",
-    "tmax": 29,
-    "mm": 0.0,
-    "pop": 0,
-    "score": 28,
-    "parts": {
-     "weather": 30.0,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -196,7 +178,7 @@
    },
    {
     "iso": "2026-12-31",
-    "tmax": 30,
+    "tmax": 31,
     "mm": 0.0,
     "pop": 0,
     "score": 37,
@@ -206,7 +188,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 3.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Eve",
@@ -227,7 +209,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 4.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Day",
@@ -240,15 +222,15 @@
     "iso": "2027-01-02",
     "tmax": 32,
     "mm": 0.0,
-    "pop": 0,
-    "score": 30,
+    "pop": 4,
+    "score": 29,
     "parts": {
-     "weather": 30.0,
+     "weather": 29.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -258,15 +240,15 @@
     "iso": "2027-01-03",
     "tmax": 32,
     "mm": 0.0,
-    "pop": 22,
+    "pop": 10,
     "score": 29,
     "parts": {
-     "weather": 29.3,
+     "weather": 29.7,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -284,7 +266,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -294,15 +276,33 @@
     "iso": "2027-01-05",
     "tmax": 32,
     "mm": 0.0,
-    "pop": 8,
+    "pop": 2,
     "score": 29,
     "parts": {
-     "weather": 29.7,
+     "weather": 29.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2027-01-06",
+    "tmax": 32,
+    "mm": 0.0,
+    "pop": 2,
+    "score": 29,
+    "parts": {
+     "weather": 29.9,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": -1.9,
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -311,36 +311,18 @@
   ],
   "phuket": [
    {
-    "iso": "2026-12-29",
-    "tmax": 32,
-    "mm": 0.3,
-    "pop": 20,
-    "score": 39,
-    "parts": {
-     "weather": 41.0,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.9,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-30",
-    "tmax": 31,
-    "mm": 0.0,
+    "tmax": 32,
+    "mm": 0.8,
     "pop": 39,
     "score": 38,
     "parts": {
-     "weather": 40.3,
+     "weather": 39.9,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -348,17 +330,17 @@
    },
    {
     "iso": "2026-12-31",
-    "tmax": 31,
-    "mm": 2.7,
+    "tmax": 32,
+    "mm": 0.8,
     "pop": 86,
-    "score": 44,
+    "score": 45,
     "parts": {
-     "weather": 36.9,
+     "weather": 37.8,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 3.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Eve",
@@ -370,16 +352,16 @@
    {
     "iso": "2027-01-01",
     "tmax": 31,
-    "mm": 2.7,
-    "pop": 67,
-    "score": 46,
+    "mm": 0.8,
+    "pop": 57,
+    "score": 47,
     "parts": {
-     "weather": 37.8,
+     "weather": 39.1,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 4.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Day",
@@ -391,16 +373,16 @@
    {
     "iso": "2027-01-02",
     "tmax": 32,
-    "mm": 0.6,
-    "pop": 25,
+    "mm": 0.4,
+    "pop": 24,
     "score": 40,
     "parts": {
-     "weather": 40.6,
+     "weather": 40.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -409,16 +391,16 @@
    {
     "iso": "2027-01-03",
     "tmax": 31,
-    "mm": 1.8,
-    "pop": 65,
-    "score": 38,
+    "mm": 2.7,
+    "pop": 79,
+    "score": 37,
     "parts": {
-     "weather": 38.3,
+     "weather": 37.2,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -427,8 +409,8 @@
    {
     "iso": "2027-01-04",
     "tmax": 32,
-    "mm": 0.0,
-    "pop": 59,
+    "mm": 0.6,
+    "pop": 53,
     "score": 39,
     "parts": {
      "weather": 39.4,
@@ -436,7 +418,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -446,15 +428,33 @@
     "iso": "2027-01-05",
     "tmax": 31,
     "mm": 0.6,
-    "pop": 80,
+    "pop": 59,
     "score": 38,
     "parts": {
-     "weather": 38.2,
+     "weather": 39.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2027-01-06",
+    "tmax": 32,
+    "mm": 1.0,
+    "pop": 65,
+    "score": 38,
+    "parts": {
+     "weather": 38.7,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": -1.9,
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -463,36 +463,18 @@
   ],
   "krabi": [
    {
-    "iso": "2026-12-29",
-    "tmax": 31,
-    "mm": 0.0,
-    "pop": 2,
-    "score": 42,
-    "parts": {
-     "weather": 43.9,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.9,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
     "iso": "2026-12-30",
     "tmax": 31,
-    "mm": 1.2,
-    "pop": 49,
+    "mm": 1.3,
+    "pop": 47,
     "score": 39,
     "parts": {
-     "weather": 41.0,
+     "weather": 41.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -501,16 +483,16 @@
    {
     "iso": "2026-12-31",
     "tmax": 32,
-    "mm": 6.1,
-    "pop": 77,
-    "score": 44,
+    "mm": 2.0,
+    "pop": 53,
+    "score": 47,
     "parts": {
-     "weather": 37.1,
+     "weather": 40.4,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 3.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Eve",
@@ -521,17 +503,17 @@
    },
    {
     "iso": "2027-01-01",
-    "tmax": 32,
-    "mm": 0.5,
-    "pop": 41,
+    "tmax": 31,
+    "mm": 0.6,
+    "pop": 31,
     "score": 50,
     "parts": {
-     "weather": 41.8,
+     "weather": 42.2,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 4.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Day",
@@ -542,17 +524,17 @@
    },
    {
     "iso": "2027-01-02",
-    "tmax": 32,
-    "mm": 0.6,
-    "pop": 29,
-    "score": 42,
+    "tmax": 31,
+    "mm": 0.2,
+    "pop": 37,
+    "score": 41,
     "parts": {
-     "weather": 42.3,
+     "weather": 42.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -561,16 +543,16 @@
    {
     "iso": "2027-01-03",
     "tmax": 30,
-    "mm": 6.3,
-    "pop": 74,
-    "score": 37,
+    "mm": 1.5,
+    "pop": 79,
+    "score": 39,
     "parts": {
-     "weather": 37.2,
+     "weather": 39.4,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -579,16 +561,16 @@
    {
     "iso": "2027-01-04",
     "tmax": 32,
-    "mm": 0.0,
+    "mm": 0.6,
     "pop": 41,
-    "score": 42,
+    "score": 41,
     "parts": {
-     "weather": 42.0,
+     "weather": 41.7,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -596,17 +578,35 @@
    },
    {
     "iso": "2027-01-05",
-    "tmax": 31,
-    "mm": 4.8,
+    "tmax": 32,
+    "mm": 1.8,
     "pop": 67,
-    "score": 38,
+    "score": 39,
     "parts": {
-     "weather": 38.3,
+     "weather": 39.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2027-01-06",
+    "tmax": 32,
+    "mm": 2.4,
+    "pop": 65,
+    "score": 39,
+    "parts": {
+     "weather": 39.6,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": -1.9,
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -615,7 +615,7 @@
   ],
   "samui": [
    {
-    "iso": "2026-12-29",
+    "iso": "2026-12-30",
     "tmax": 30,
     "mm": 0.0,
     "pop": 0,
@@ -626,25 +626,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -1.9,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
-   {
-    "iso": "2026-12-30",
-    "tmax": 29,
-    "mm": 0.0,
-    "pop": 6,
-    "score": 43,
-    "parts": {
-     "weather": 44.7,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -654,15 +636,15 @@
     "iso": "2026-12-31",
     "tmax": 30,
     "mm": 0.0,
-    "pop": 27,
-    "score": 51,
+    "pop": 6,
+    "score": 52,
     "parts": {
-     "weather": 43.7,
+     "weather": 44.7,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 3.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Eve",
@@ -673,17 +655,17 @@
    },
    {
     "iso": "2027-01-01",
-    "tmax": 30,
-    "mm": 0.6,
-    "pop": 23,
-    "score": 52,
+    "tmax": 29,
+    "mm": 1.4,
+    "pop": 30,
+    "score": 51,
     "parts": {
-     "weather": 43.6,
+     "weather": 42.9,
      "event": 0.0,
      "holiday_th": 6.0,
      "holiday_abroad": 4.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Day",
@@ -695,16 +677,16 @@
    {
     "iso": "2027-01-02",
     "tmax": 28,
-    "mm": 7.0,
-    "pop": 90,
+    "mm": 6.1,
+    "pop": 86,
     "score": 37,
     "parts": {
-     "weather": 37.2,
+     "weather": 37.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -713,16 +695,16 @@
    {
     "iso": "2027-01-03",
     "tmax": 29,
-    "mm": 7.2,
-    "pop": 82,
-    "score": 37,
+    "mm": 4.3,
+    "pop": 90,
+    "score": 38,
     "parts": {
-     "weather": 37.5,
+     "weather": 38.6,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -732,15 +714,15 @@
     "iso": "2027-01-04",
     "tmax": 30,
     "mm": 1.2,
-    "pop": 75,
-    "score": 40,
+    "pop": 60,
+    "score": 41,
     "parts": {
-     "weather": 40.8,
+     "weather": 41.6,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -749,16 +731,34 @@
    {
     "iso": "2027-01-05",
     "tmax": 30,
-    "mm": 2.4,
-    "pop": 82,
-    "score": 39,
+    "mm": 1.0,
+    "pop": 51,
+    "score": 41,
     "parts": {
-     "weather": 39.9,
+     "weather": 42.1,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2027-01-06",
+    "tmax": 30,
+    "mm": 0.8,
+    "pop": 56,
+    "score": 41,
+    "parts": {
+     "weather": 41.9,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": -1.9,
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -766,24 +766,6 @@
    }
   ],
   "chiangmai": [
-   {
-    "iso": "2026-12-29",
-    "tmax": 27,
-    "mm": 0.0,
-    "pop": 0,
-    "score": 36,
-    "parts": {
-     "weather": 38.0,
-     "event": 0.0,
-     "holiday_th": 0.0,
-     "holiday_abroad": 0.0,
-     "fuel": -1.9,
-     "fx": -0.1
-    },
-    "event": null,
-    "missing": false,
-    "alcohol_ban": false
-   },
    {
     "iso": "2026-12-30",
     "tmax": 28,
@@ -796,7 +778,7 @@
      "holiday_th": 0.0,
      "holiday_abroad": 0.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -804,7 +786,7 @@
    },
    {
     "iso": "2026-12-31",
-    "tmax": 29,
+    "tmax": 28,
     "mm": 0.0,
     "pop": 0,
     "score": 45,
@@ -814,7 +796,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 3.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Eve",
@@ -825,7 +807,7 @@
    },
    {
     "iso": "2027-01-01",
-    "tmax": 29,
+    "tmax": 28,
     "mm": 0.0,
     "pop": 0,
     "score": 46,
@@ -835,7 +817,7 @@
      "holiday_th": 6.0,
      "holiday_abroad": 4.0,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": {
      "en": "New Year's Day",
@@ -848,15 +830,15 @@
     "iso": "2027-01-02",
     "tmax": 28,
     "mm": 0.0,
-    "pop": 2,
+    "pop": 8,
     "score": 37,
     "parts": {
-     "weather": 37.9,
+     "weather": 37.8,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -866,15 +848,15 @@
     "iso": "2027-01-03",
     "tmax": 28,
     "mm": 0.0,
-    "pop": 2,
+    "pop": 0,
     "score": 37,
     "parts": {
-     "weather": 37.9,
+     "weather": 38.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -885,14 +867,14 @@
     "tmax": 28,
     "mm": 0.0,
     "pop": 0,
-    "score": 38,
+    "score": 37,
     "parts": {
      "weather": 38.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -903,14 +885,32 @@
     "tmax": 28,
     "mm": 0.0,
     "pop": 0,
-    "score": 38,
+    "score": 37,
     "parts": {
      "weather": 38.0,
      "event": 0.0,
      "holiday_th": 0.0,
      "holiday_abroad": 1.5,
      "fuel": -1.9,
-     "fx": -0.1
+     "fx": -0.2
+    },
+    "event": null,
+    "missing": false,
+    "alcohol_ban": false
+   },
+   {
+    "iso": "2027-01-06",
+    "tmax": 28,
+    "mm": 0.0,
+    "pop": 0,
+    "score": 37,
+    "parts": {
+     "weather": 38.0,
+     "event": 0.0,
+     "holiday_th": 0.0,
+     "holiday_abroad": 1.5,
+     "fuel": -1.9,
+     "fx": -0.2
     },
     "event": null,
     "missing": false,
@@ -920,17 +920,17 @@
  },
  "fx": {
   "USD": 1,
-  "AUD": 1.536959,
-  "CNY": 6.691605,
-  "EUR": 0.936437,
-  "GBP": 0.782833,
-  "INR": 93.525357,
-  "KRW": 1338.595884,
-  "MYR": 4.16761,
-  "RUB": 82.081133,
-  "THB": 34.049895
+  "AUD": 1.537701,
+  "CNY": 6.682196,
+  "EUR": 0.938888,
+  "GBP": 0.783694,
+  "INR": 93.630979,
+  "KRW": 1331.341749,
+  "MYR": 4.159127,
+  "RUB": 82.057851,
+  "THB": 33.98541
  },
- "fx_time": "2026-12-29T00:02:31+00:00",
+ "fx_time": "2026-12-30T00:02:32+00:00",
  "fx_source": "ExchangeRate-API (open.er-api.com)",
  "fx_source_url": "https://open.er-api.com/v6/latest/USD",
  "fx_note_ru": "Справочный курс (mid-market), не курс обменника",
@@ -940,77 +940,77 @@
   "brent_source": "FRED DCOILBRENTEU (U.S. EIA, Europe Brent spot FOB)",
   "brent_source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
   "brent_delta": 0.0485,
-  "usdthb": 34.04,
-  "usdthb_date": "2026-12-28",
+  "usdthb": 33.975,
+  "usdthb_date": "2026-12-29",
   "usdthb_source": "ECB euro reference rates (cross via EUR)",
-  "usdthb_delta": -0.0004,
+  "usdthb_delta": -0.0014,
   "purchasing_power": {
    "CNY": {
     "name": "Китай",
     "share": 9.69,
-    "thb": 5.093546,
-    "delta": 0.0019,
-    "date": "2026-12-28",
+    "thb": 5.091717,
+    "delta": 0.0014,
+    "date": "2026-12-29",
     "source": "ECB"
    },
    "MYR": {
     "name": "Малайзия",
     "share": 10.92,
-    "thb": 8.16815,
+    "thb": 8.167941,
     "delta": 0.0012,
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "source": "ECB"
    },
    "RUB": {
     "name": "Россия",
     "share": 7.97,
-    "thb": 0.415736,
-    "delta": 0.0147,
-    "date": "2026-12-29",
+    "thb": 0.414638,
+    "delta": 0.0113,
+    "date": "2026-12-30",
     "source": "Bank of Russia"
    },
    "INR": {
     "name": "Индия",
     "share": 7.75,
-    "thb": 0.364085,
-    "delta": -0.0082,
-    "date": "2026-12-28",
+    "thb": 0.363086,
+    "delta": -0.0105,
+    "date": "2026-12-29",
     "source": "ECB"
    },
    "KRW": {
     "name": "Южная Корея",
     "share": 3.6,
-    "thb": 0.025415,
-    "delta": -0.0048,
-    "date": "2026-12-28",
+    "thb": 0.025521,
+    "delta": -0.0004,
+    "date": "2026-12-29",
     "source": "ECB"
    },
    "GBP": {
     "name": "Британия",
     "share": 3.79,
-    "thb": 43.507146,
-    "delta": -0.0077,
-    "date": "2026-12-28",
+    "thb": 43.426242,
+    "delta": -0.0091,
+    "date": "2026-12-29",
     "source": "ECB"
    },
    "EUR": {
     "name": "Еврозона",
     "share": 6.71,
-    "thb": 36.345,
-    "delta": -0.0082,
-    "date": "2026-12-28",
+    "thb": 36.224,
+    "delta": -0.0111,
+    "date": "2026-12-29",
     "source": "ECB"
    },
    "AUD": {
     "name": "Австралия",
     "share": 2.53,
-    "thb": 22.129201,
-    "delta": -0.0034,
-    "date": "2026-12-28",
+    "thb": 22.108026,
+    "delta": -0.0042,
+    "date": "2026-12-29",
     "source": "ECB"
    }
   },
-  "pp_composite": -0.0005,
+  "pp_composite": -0.0016,
   "weights": {
    "kind": "arrivals_share_pct",
    "unit": "% of international arrivals",
@@ -1131,6 +1131,25 @@
     "type": "public_holiday"
    }
   ],
+  "2027-01-06": [
+   {
+    "country": "RU",
+    "name": "New Year Holiday",
+    "type": "public_holiday"
+   },
+   {
+    "country": "MY",
+    "name": "Isra and Mi'raj (regional holiday) (tentative)",
+    "type": "regional_holiday",
+    "where": "Kedah, Negeri Sembilan, Perlis, Terengganu"
+   },
+   {
+    "country": "DE",
+    "name": "Epiphany (regional holiday)",
+    "type": "regional_holiday",
+    "where": "Baden-Württemberg, Bavaria, Saxony-Anhalt"
+   }
+  ],
   "2027-01-02": [
    {
     "country": "RU",
@@ -1144,37 +1163,37 @@
    "name": "Open-Meteo forecast API (CC BY 4.0)",
    "url": "https://open-meteo.com/",
    "ok": true,
-   "retrieved_at": "2026-12-29T08:48:50+00:00"
+   "retrieved_at": "2026-12-30T08:36:53+00:00"
   },
   "holidays": {
    "name": "Google Calendar public holiday feeds",
    "url": "https://calendar.google.com/",
    "ok": true,
-   "retrieved_at": "2026-12-29T08:48:50+00:00"
+   "retrieved_at": "2026-12-30T08:36:53+00:00"
   },
   "fx": {
    "name": "ExchangeRate-API (open.er-api.com)",
    "url": "https://open.er-api.com/v6/latest/USD",
    "ok": true,
-   "retrieved_at": "2026-12-29T08:48:50+00:00"
+   "retrieved_at": "2026-12-30T08:36:53+00:00"
   },
   "ecb": {
    "name": "ECB euro reference rates",
    "url": "https://data.ecb.europa.eu/data/datasets/EXR",
    "ok": true,
-   "retrieved_at": "2026-12-29T08:48:50+00:00"
+   "retrieved_at": "2026-12-30T08:36:53+00:00"
   },
   "cbr": {
    "name": "Bank of Russia",
    "url": "https://www.cbr.ru/currency_base/dynamics/",
    "ok": true,
-   "retrieved_at": "2026-12-29T08:48:50+00:00"
+   "retrieved_at": "2026-12-30T08:36:53+00:00"
   },
   "brent": {
    "name": "FRED DCOILBRENTEU (U.S. EIA, Europe Brent spot FOB)",
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "ok": true,
-   "retrieved_at": "2026-12-29T08:48:50+00:00"
+   "retrieved_at": "2026-12-30T08:36:53+00:00"
   }
  },
  "errors": []

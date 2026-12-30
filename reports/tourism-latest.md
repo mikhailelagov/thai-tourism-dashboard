@@ -1,8 +1,8 @@
-# Утренняя сводка по Таиланду — 29.12.2026
-Составлено 29.12.2026 15:49, Asia/Bangkok.
+# Утренняя сводка по Таиланду — 30.12.2026
+Составлено 30.12.2026 15:37, Asia/Bangkok.
 
 ## Камеры за последние 24 часа
-Окно: 28.12.2026 15:49 — 29.12.2026 15:49, Бангкок. Учитываются только проверенные кадры; отсутствие замера не равно нулю.
+Окно: 29.12.2026 15:37 — 30.12.2026 15:37, Бангкок. Учитываются только проверенные кадры; отсутствие замера не равно нулю.
 
 | Направление | Покрытие проверенными кадрами | Последний проверенный кадр | Состояние камер |
 |---|---|---|---|
@@ -13,19 +13,19 @@
 Число людей в отдельном кадре не показывает количество туристов в городе. Прогноз численности и проценты изменения не рассчитываются: нужна сопоставимая история проверенных камер.
 
 ## Погода: сегодня и следующие два дня
-Период 29.12–31.12. [Open-Meteo](https://open-meteo.com/): сбор данных 29.12.2026 15:48, Бангкок; время выпуска модели в файле не сохранено.
+Период 30.12–01.01. [Open-Meteo](https://open-meteo.com/): сбор данных 30.12.2026 15:36, Бангкок; время выпуска модели в файле не сохранено.
 
-- **Паттайя:** 29.12: осадки мало ограничивают прогулки, до 30 °C; 30.12: осадки мало ограничивают прогулки, до 29 °C; 31.12: осадки мало ограничивают прогулки, до 30 °C.
-- **Пхукет:** 29.12: осадки мало ограничивают прогулки, до 32 °C; 30.12: осадки мало ограничивают прогулки, до 31 °C; 31.12: дождь может мешать прогулкам; нужен вариант под крышей, до 31 °C.
-- **Бангкок:** 29.12: осадки мало ограничивают прогулки, до 29 °C; 30.12: осадки мало ограничивают прогулки, до 30 °C; 31.12: осадки мало ограничивают прогулки, до 31 °C.
-- **Краби:** 29.12: осадки мало ограничивают прогулки, до 31 °C; 30.12: возможны дожди; планировать укрытие, до 31 °C; 31.12: дождь может мешать прогулкам; нужен вариант под крышей, до 32 °C.
-- **Самуи:** 29.12: осадки мало ограничивают прогулки, до 30 °C; 30.12: осадки мало ограничивают прогулки, до 29 °C; 31.12: осадки мало ограничивают прогулки, до 30 °C.
-- **Чиангмай:** 29.12: осадки мало ограничивают прогулки, до 27 °C; 30.12: осадки мало ограничивают прогулки, до 28 °C; 31.12: осадки мало ограничивают прогулки, до 29 °C.
+- **Паттайя:** 30.12: осадки мало ограничивают прогулки, до 30 °C; 31.12: осадки мало ограничивают прогулки, до 31 °C; 01.01: осадки мало ограничивают прогулки, до 32 °C.
+- **Пхукет:** 30.12: осадки мало ограничивают прогулки, до 32 °C; 31.12: дождь может мешать прогулкам; нужен вариант под крышей, до 32 °C; 01.01: возможны дожди; планировать укрытие, до 31 °C.
+- **Бангкок:** 30.12: осадки мало ограничивают прогулки, до 31 °C; 31.12: осадки мало ограничивают прогулки, до 32 °C; 01.01: осадки мало ограничивают прогулки, до 32 °C.
+- **Краби:** 30.12: возможны дожди; планировать укрытие, до 31 °C; 31.12: возможны дожди; планировать укрытие, до 32 °C; 01.01: осадки мало ограничивают прогулки, до 31 °C.
+- **Самуи:** 30.12: осадки мало ограничивают прогулки, до 30 °C; 31.12: осадки мало ограничивают прогулки, до 30 °C; 01.01: осадки мало ограничивают прогулки, до 29 °C.
+- **Чиангмай:** 30.12: осадки мало ограничивают прогулки, до 28 °C; 31.12: осадки мало ограничивают прогулки, до 28 °C; 01.01: осадки мало ограничивают прогулки, до 28 °C.
 
 Это условия для активности на улице, а не прогноз туристического спроса.
 
 ## Прибытия иностранцев (MOTS)
-[MOTS](https://www.mots.go.th/news/category/817), [файл XLSX](https://www.mots.go.th/images/v2022_7f223ebc-5de1-4670-ba1e-f90f494bf43c.xlsx): период ноябрь 2026 (2026-11), предварительные данные; опубликовано 01.12.2026 14:41 (Бангкок), 28 дн. назад; задержка публикации 1 дн.; от конца периода до отчёта 29 дн. Получено 29.12.2026 15:48 (Бангкок).
+[MOTS](https://www.mots.go.th/news/category/817), [файл XLSX](https://www.mots.go.th/images/v2022_7f223ebc-5de1-4670-ba1e-f90f494bf43c.xlsx): период ноябрь 2026 (2026-11), предварительные данные; опубликовано 01.12.2026 14:41 (Бангкок), 29 дн. назад; задержка публикации 1 дн.; от конца периода до отчёта 30 дн. Получено 30.12.2026 15:37 (Бангкок).
 
 - **Ноябрь 2026: 2 814 100** прибытий, −3,5% г/г (2025: 2 914 810).
 - **С начала года (01–11.2026): 28 278 406**, −4,5% г/г (2025: 29 603 878).
@@ -47,7 +47,7 @@
 Прибытия — въезды иностранцев в Таиланд в целом, а не в Паттайю; один человек может въехать несколько раз.
 
 ## Провинции (MOTS)
-[MOTS](https://www.mots.go.th/news/category/820), [файл XLSX](https://www.mots.go.th/images/v2022_2d5dc27a-3243-4e4f-8411-b7dee3028088.xlsx): период ноябрь 2026 (2026-11), предварительные данные; опубликовано 16.12.2026 12:04 (Бангкок), 13 дн. назад; задержка публикации 16 дн.; от конца периода до отчёта 29 дн. Получено 29.12.2026 15:48 (Бангкок).
+[MOTS](https://www.mots.go.th/news/category/820), [файл XLSX](https://www.mots.go.th/images/v2022_2d5dc27a-3243-4e4f-8411-b7dee3028088.xlsx): период ноябрь 2026 (2026-11), предварительные данные; опубликовано 16.12.2026 12:04 (Бангкок), 14 дн. назад; задержка публикации 16 дн.; от конца периода до отчёта 30 дн. Получено 30.12.2026 15:37 (Бангкок).
 
 | Провинция | Загрузка отелей | Иностранные посещения | Доход от посетителей |
 |---|---|---|---|
@@ -62,49 +62,49 @@
 Провинция шире курорта; посещения провинций нельзя складывать и сравнивать с прибытиями в страну. Посещения и доход — оценки MOTS по данным размещения, а не кассовые данные.
 
 ## Опубликованная статистика отелей
-Последняя проверка [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875): 29.12.2026 15:48 (Бангкок); последний период в отчёте: 2026-10.
+Последняя проверка [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875): 30.12.2026 15:37 (Бангкок); последний период в отчёте: 2026-11.
 Месячные данные BOT/MOTS; это опубликованные наблюдения, а не оценка сегодняшнего дня.
 
-- **Фактическая загрузка отелей — Центральный регион, включая Бангкок: 68,01%**, период 2026-10; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.11.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 59 дн.; предварительные данные.
-- **Фактическая загрузка отелей — Северный регион: 64,83%**, период 2026-10; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.11.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 59 дн.; предварительные данные.
-- **Фактическая загрузка отелей — Южный регион: 74,02%**, период 2026-10; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.11.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 59 дн.; предварительные данные.
-- **Фактическая загрузка отелей — Весь Таиланд: 69,28%**, период 2026-10; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.11.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 59 дн.; предварительные данные.
-- **Предварительное бронирование на 3 месяца — Центральный регион, включая Бангкок: 22,46%**, период 2026-10; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.11.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 59 дн.; предварительные данные.
-- **Предварительное бронирование на 3 месяца — Северный регион: 11,19%**, период 2026-10; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.11.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 59 дн.; предварительные данные.
-- **Предварительное бронирование на 3 месяца — Южный регион: 20,93%**, период 2026-10; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.11.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 59 дн.; предварительные данные.
-- **Предварительное бронирование на 3 месяца — Весь Таиланд: 17,22%**, период 2026-10; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.11.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 59 дн.; предварительные данные.
+- **Фактическая загрузка отелей — Центральный регион, включая Бангкок: 73,07%**, период 2026-11; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.12.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 30 дн.; предварительные данные.
+- **Фактическая загрузка отелей — Северный регион: 78,45%**, период 2026-11; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.12.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 30 дн.; предварительные данные.
+- **Фактическая загрузка отелей — Южный регион: 75,65%**, период 2026-11; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.12.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 30 дн.; предварительные данные.
+- **Фактическая загрузка отелей — Весь Таиланд: 73,92%**, период 2026-11; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.12.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 30 дн.; предварительные данные.
+- **Предварительное бронирование на 3 месяца — Центральный регион, включая Бангкок: 21,87%**, период 2026-11; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.12.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 30 дн.; предварительные данные.
+- **Предварительное бронирование на 3 месяца — Северный регион: 12,93%**, период 2026-11; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.12.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 30 дн.; предварительные данные.
+- **Предварительное бронирование на 3 месяца — Южный регион: 23,75%**, период 2026-11; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.12.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 30 дн.; предварительные данные.
+- **Предварительное бронирование на 3 месяца — Весь Таиланд: 18,57%**, период 2026-11; [BOT](https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=875), отметка публикации/обновления 30.12.2026 14:30 (Бангкок); задержка публикации 30 дн., от конца периода до отчёта 30 дн.; предварительные данные.
 
 Широкие регионы статистики нельзя приравнивать к отдельным городам: «Юг» не означает отдельно Пхукет, Самуи или Краби; «Север» — отдельно Чиангмай; «Центр» — отдельно Паттайю или Бангкок. Бронирование на 3 месяца — показатель опубликованного периода, не обещанная будущая загрузка.
 
 ## Новости за 7 дней
-Окно: 22.12.2026 15:49 — 29.12.2026 15:49, Бангкок. Сбор новостей: 29.12.2026 15:49.
+Окно: 23.12.2026 15:37 — 30.12.2026 15:37, Бангкок. Сбор новостей: 30.12.2026 15:37.
 
 **Каннабис**
-- [Malaysian among two arrested as police seize 223 cannabis joints at Koh Phangan hostel](https://www.nationthailand.com/news/general/40075031) — Nation Thailand, 24.12.2026
+- [Three arrested in Phuket cannabis shop raids](https://www.thephuketnews.com/three-arrested-in-phuket-cannabis-shop-raids-102650.php) — The Phuket News, 29.12.2026
 
 **Въезд и визы**
+- [Japan plans to require visa-free visitors to apply online for each trip](https://www.nationthailand.com/news/world/40075218) — Nation Thailand, 29.12.2026
+- [Japanese business travellers can enter Thailand visa-free for 30 days in 2027](https://www.nationthailand.com/news/general/40075213) — Nation Thailand, 29.12.2026
 - [Maldives makes ban on Israeli passport holders permanent in new law](https://thethaiger.com/travel/maldives-makes-ban-on-israeli-passport-holders-permanent-in-new-law) — The Thaiger, 28.12.2026
-- [Immigration police arrest three over alleged front firm in Mukdahan](https://thethaiger.com/hot-news/crime/mukdahan-nominee-firm-raid-3-held) — The Thaiger, 28.12.2026
-- [Maldives makes ban on Israeli passport holders permanent](https://www.nationthailand.com/news/world/40075139) — Nation Thailand, 28.12.2026
 
 **Авиасообщение**
 - [เติมสีสันเมืองท่องเที่ยว! รองบอยหารือจัดกิจกรรมการบินโดรนในพื้นที่พัทยา](https://pattaya.go.th/2026/12/23/%f0%9f%8c%8c%e0%b9%80%e0%b8%95%e0%b8%b4%e0%b8%a1%e0%b8%aa%e0%b8%b5%e0%b8%aa%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%97%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%97/) — Pattaya City Hall, 23.12.2026, официальный источник, на тайском
-- [Thai Airways to raise fuel surcharge by US$10 on Japan flights](https://www.nationthailand.com/news/tourism/40075205) — Nation Thailand, 29.12.2026
-- [82 year old German man dies at Thai wife’s home in Buriram before flight back home](https://thethaiger.com/news/northern-thailand/82-year-old-german-man-dies-in-buriram-before-flight-back-home) — The Thaiger, 28.12.2026
+- [Iran criticises Thailand over cancelled Phuket repatriation flight](https://www.nationthailand.com/news/general/40075243) — Nation Thailand, 30.12.2026
+- [IRGC members and their families reportedly stranded at Phuket airport](https://www.nationthailand.com/news/world/40075241) — Nation Thailand, 30.12.2026
 
 **Статистика**
 - [Thailand’s foreign tourist arrivals down almost 4% in 2026](https://www.khaosodenglish.com/tourism/2026/12/29/thailands-foreign-tourist-arrivals-down-almost-4-in-2026/) — Khaosod English, 29.12.2026
 - [Thailand targets 4 trillion baht in tourism revenue by 2032](https://www.nationthailand.com/news/policy/40075206) — Nation Thailand, 29.12.2026
-- [Thailand’s international tourist arrivals exceed 31 million](https://www.nationthailand.com/news/tourism/40075168) — Nation Thailand, 28.12.2026
+- [Phuket tourism revenue tops B494bn despite visitor decline](https://www.thephuketnews.com/phuket-tourism-revenue-tops-b494bn-despite-visitor-decline-102620.php) — The Phuket News, 29.12.2026
 
 **Алкоголь**
-- [Police target drink-driving in 7-day New Year crackdown](https://www.nationthailand.com/news/general/40075188) — Nation Thailand, 29.12.2026
-- [Pattaya Police Set Up Alcohol and Traffic Checkpoints for New Year 7 Dangerous Days; Loud Exhausts and Reckless Riding Warned](https://thepattayanews.com/2026/12/29/pattaya-police-set-up-alcohol-and-traffic-checkpoints-for-new-year-7-dangerous-days-loud-exhausts-and-reckless-riding-warned/) — The Pattaya News, 29.12.2026
+- [275 drunk driving cases on first day of Thai New Year crackdown](https://thethaiger.com/news/national/275-drunk-driving-on-first-day-of-new-year-road-safety-campaign) — The Thaiger, 30.12.2026
+- [Shanghai nightclub INS LAND to open in Bangkok’s EMSPHERE in late 2027](https://thethaiger.com/news/bangkok/ins-land-bangkok-emsphere-late-2027) — The Thaiger, 29.12.2026
 
-Показано 12 из 174 новостей по темам; заголовки — как у источника, без проверки фактов.
+Показано 12 из 171 новостей по темам; заголовки — как у источника, без проверки фактов.
 
 ## Курсы
-- [ЕЦБ](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html), справочные курсы на 28.12.2026 (пересчёт через евро): 1 USD = 34,04 THB; 1 EUR = 36,34 THB; 1 CNY = 5,09 THB; 1 INR = 0,3641 THB; 100 KRW = 2,54 THB; 1 MYR = 8,17 THB; 1 GBP = 43,51 THB.
-- [Банк России](https://www.cbr.ru/currency_base/daily/), официальный курс на 29.12.2026: 1 THB = 2,4054 RUB (1 RUB = 0,4157 THB).
+- [ЕЦБ](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html), справочные курсы на 29.12.2026 (пересчёт через евро): 1 USD = 33,97 THB; 1 EUR = 36,22 THB; 1 CNY = 5,09 THB; 1 INR = 0,3631 THB; 100 KRW = 2,55 THB; 1 MYR = 8,17 THB; 1 GBP = 43,43 THB.
+- [Банк России](https://www.cbr.ru/currency_base/daily/), официальный курс на 30.12.2026: 1 THB = 2,4117 RUB (1 RUB = 0,4146 THB).
 
 Это официальные справочные курсы, а не котировки обменников.
