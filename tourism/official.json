@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-31T08:34:22+00:00",
+ "built_at": "2027-01-01T08:53:39+00:00",
  "arrivals": {
   "source": "MOTS",
   "source_url": "https://www.mots.go.th/news/category/817",
   "file_url": "https://www.mots.go.th/images/v2022_7f223ebc-5de1-4670-ba1e-f90f494bf43c.xlsx",
   "published_at": "2026-12-01T07:41:41+00:00",
-  "retrieved_at": "2026-12-31T08:34:22+00:00",
+  "retrieved_at": "2027-01-01T08:53:39+00:00",
   "period": "2026-11",
   "status": "preliminary",
   "total": {
@@ -190,7 +190,7 @@
   "source_url": "https://www.mots.go.th/news/category/820",
   "file_url": "https://www.mots.go.th/images/v2022_2d5dc27a-3243-4e4f-8411-b7dee3028088.xlsx",
   "published_at": "2026-12-16T05:04:57+00:00",
-  "retrieved_at": "2026-12-31T08:34:22+00:00",
+  "retrieved_at": "2027-01-01T08:53:39+00:00",
   "period": "2026-11",
   "status": "preliminary",
   "sheet": "พ.ย.2569p",
@@ -319,23 +319,23 @@
    "source": "ECB",
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
    "data_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.THB+USD+CNY+INR+KRW+MYR+GBP.EUR.SP00.A?lastNObservations=5&format=csvdata",
-   "retrieved_at": "2026-12-31T08:34:22+00:00",
-   "date": "2026-12-30",
+   "retrieved_at": "2027-01-01T08:53:39+00:00",
+   "date": "2026-12-31",
    "thb_per": {
-    "USD": 34.0049,
-    "EUR": 36.035,
-    "CNY": 5.10425,
-    "INR": 0.362991,
-    "KRW": 0.0255025,
-    "MYR": 8.15955,
-    "GBP": 43.1826
+    "USD": 34.0897,
+    "EUR": 36.084,
+    "CNY": 5.11358,
+    "INR": 0.364469,
+    "KRW": 0.0256632,
+    "MYR": 8.1555,
+    "GBP": 43.3181
    }
   },
   "cbr": {
    "source": "Bank of Russia",
    "source_url": "https://www.cbr.ru/currency_base/daily/",
    "data_url": "https://www.cbr.ru/scripts/XML_daily.asp",
-   "retrieved_at": "2026-12-31T08:34:22+00:00",
+   "retrieved_at": "2027-01-01T08:53:39+00:00",
    "date": "2026-12-31",
    "rub_per_thb": 2.4437
   }
@@ -343,7 +343,7 @@
  "errors": [
   {
    "source": "bot",
-   "at": "2026-12-31T08:34:22+00:00",
+   "at": "2027-01-01T08:53:39+00:00",
    "error": "invalid data: File is not a zip file"
   }
  ]
